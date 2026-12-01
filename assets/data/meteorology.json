@@ -1,0 +1,1311 @@
+[
+ {
+  "n": 1,
+  "q": "What clouds and weather may result from an humid and instable air mass, that is pushed against a chain of mountains by the predominant wind and forced to rise?",
+  "o": [
+   "Smooth, unstructured NS cloud with light drizzle or snow (during winter).",
+   "Overcast low stratus (high fog) with no precipitation.",
+   "Embedded CB with thunderstorms and showers of hail and/or rain.",
+   "Thin Altostratus and Cirrostratus clouds with light and steady precipitation."
+  ],
+  "a": 2
+ },
+ {
+  "n": 2,
+  "q": "What type of fog emerges if humid and almost saturated air, is forced to rise upslope of hills or shallow mountains by the prevailling wind?",
+  "o": [
+   "Advection fog",
+   "Orographic fog",
+   "Radiation fog",
+   "Steaming fog"
+  ],
+  "a": 1
+ },
+ {
+  "n": 3,
+  "q": "What is the relation between the surface pressure pattern and the pressure pattern in the upper troposphere (> 18.000 ft)?",
+  "o": [
+   "With a cold surface high, pressure levels bulge upwards throughout the troposphere.",
+   "With a warm surface high, low pressure is likely in the upper troposphere.",
+   "With a cold surface high, low pressure is likely in the upper troposphere.",
+   "With a cold surface high, pressure levels bulge downwards throughout the troposphere."
+  ],
+  "a": 2
+ },
+ {
+  "n": 4,
+  "q": "What situation is called \"over-development\" in a weather report?",
+  "o": [
+   "Widespreading of Cumulus clouds below an inversion layer",
+   "Development of a thermal low to a storm depression",
+   "Vertical development of Cumulus clouds to rain showers",
+   "Change from blue thermals to cloudy thermals during the afternoon"
+  ],
+  "a": 2
+ },
+ {
+  "n": 5,
+  "q": "What is the gas composition of \"air\"?",
+  "o": [
+   "Oxygen 21 % Water vapour 78 % Noble gases / carbon dioxide 1 %",
+   "Oxygen 21 % Nitrogen 78 % Noble gases / carbon dioxide 1 %",
+   "Nitrogen 21 % Oxygen 78 % Noble gases / carbon dioxide 1 %",
+   "Oxygen 78 % Water vapour 21 % Nitrogen 1 %"
+  ],
+  "a": 1
+ },
+ {
+  "n": 6,
+  "q": "Weather phenomena are most common to be found in which atmospheric layer?",
+  "o": [
+   "Tropopause",
+   "Stratosphere",
+   "Troposphere",
+   "Thermosphere"
+  ],
+  "a": 2
+ },
+ {
+  "n": 7,
+  "q": "What is the mass of a \"cube of air\" with the edges 1 m long, at MSL according ISA?",
+  "o": [
+   "1,225 kg",
+   "0,1225 kg",
+   "0,01225 kg",
+   "12,25 kg"
+  ],
+  "a": 0
+ },
+ {
+  "n": 8,
+  "q": "At what rate does the temperature change with increasing height according to ISA (ICAO Standard Atmosphere) within the troposphere?",
+  "o": [
+   "Decreases by 2° C / 100 m",
+   "Decreases by 2° C / 1000 ft",
+   "Increases by 2° C / 100 m",
+   "Increases by 2° C / 1000 ft"
+  ],
+  "a": 1
+ },
+ {
+  "n": 9,
+  "q": "What is the mean height of the tropopause according to ISA (ICAO Standard Atmosphere)?",
+  "o": [
+   "18000 ft",
+   "11000 m",
+   "36000 m",
+   "11000 ft"
+  ],
+  "a": 1
+ },
+ {
+  "n": 10,
+  "q": "The term \"tropopause\" is defined as...",
+  "o": [
+   "the boundary area between the troposphere and the stratosphere.",
+   "the boundary area between the mesosphere and the stratosphere.",
+   "the height above which the temperature starts to decrease.",
+   "the layer above the troposphere showing an increasing temperature."
+  ],
+  "a": 0
+ },
+ {
+  "n": 11,
+  "q": "Temperatures will be given by meteorological aviation services in Europe in which unit?",
+  "o": [
+   "Degrees Centigrade (° C)",
+   "Degrees Fahrenheit",
+   "Gpdam",
+   "Kelvin"
+  ],
+  "a": 0
+ },
+ {
+  "n": 12,
+  "q": "What is meant by \"inversion layer\"?",
+  "o": [
+   "An atmospheric layer where temperature increases with increasing height",
+   "A boundary area between two other layers within the atmosphere",
+   "An atmospheric layer where temperature decreases with increasing height",
+   "An atmospheric layer with constant temperature with increasing height"
+  ],
+  "a": 0
+ },
+ {
+  "n": 13,
+  "q": "What is meant by \"isothermal layer\"?",
+  "o": [
+   "An atmospheric layer where temperature increases with increasing height",
+   "A boundary area between two other layers within the atmosphere",
+   "An atmospheric layer with constant temperature with increasing height",
+   "An atmospheric layer where temperature decreases with increasing height"
+  ],
+  "a": 2
+ },
+ {
+  "n": 14,
+  "q": "The temperature lapse rate with increasing height within the troposphere according ISA is...",
+  "o": [
+   "0,65° C / 100 m.",
+   "1° C / 100 m.",
+   "0,6° C / 100 m.",
+   "3° C / 100 m."
+  ],
+  "a": 0
+ },
+ {
+  "n": 15,
+  "q": "Which process may result in an inversion layer at about 5000 ft (1500 m) height?",
+  "o": [
+   "Intensive sunlight insolation during a warm summer day",
+   "Advection of cool air in the upper troposphere",
+   "Widespread descending air within a high pressure area",
+   "Ground cooling by radiation during the night"
+  ],
+  "a": 2
+ },
+ {
+  "n": 16,
+  "q": "An inversion layer close to the ground can be caused by...",
+  "o": [
+   "thickening of clouds in medium layers.",
+   "large-scale lifting of air.",
+   "intensifying and gusting winds.",
+   "ground cooling during the night."
+  ],
+  "a": 3
+ },
+ {
+  "n": 17,
+  "q": "What is the ISA standard pressure at FL 180 (5500 m)?",
+  "o": [
+   "500 hPa",
+   "300 hPa",
+   "250 hPa",
+   "1013.25 hPa"
+  ],
+  "a": 0
+ },
+ {
+  "n": 18,
+  "q": "The pressure which is measured at a ground station and reduced to mean sea level (MSL) by means of the actual atmospheric conditions is called...",
+  "o": [
+   "QFE.",
+   "QNH.",
+   "QNE.",
+   "QFF."
+  ],
+  "a": 3
+ },
+ {
+  "n": 19,
+  "q": "How do air density and flight performance change with decreasing temperature (at constant pressure)?",
+  "o": [
+   "Air density increases, flight performance decreases",
+   "Air density increases, flight performance increases",
+   "Air density decreases, flight performance decreases",
+   "Air density decreases, flight performance increases"
+  ],
+  "a": 1
+ },
+ {
+  "n": 20,
+  "q": "Which processes result in decreasing air density?",
+  "o": [
+   "Decreasing temperature, decreasing pressure",
+   "Increasing temperature, decreasing pressure",
+   "Decreasing temperature, increasing pressure",
+   "Increasing temperature, increasing pressure"
+  ],
+  "a": 1
+ },
+ {
+  "n": 21,
+  "q": "The pressure at MSL in ISA conditions is...",
+  "o": [
+   "113.25 hPa.",
+   "1013.25 hPa.",
+   "15 hPa.",
+   "1123 hPa."
+  ],
+  "a": 1
+ },
+ {
+  "n": 22,
+  "q": "The height of the tropopause of the International Standard Atmosphere (ISA) is at...",
+  "o": [
+   "48000 ft.",
+   "11000 ft.",
+   "36000 ft.",
+   "5500 ft."
+  ],
+  "a": 2
+ },
+ {
+  "n": 23,
+  "q": "The barometric altimeter indicates height above...",
+  "o": [
+   "standard pressure 1013.25 hPa.",
+   "a selected reference pressure level.",
+   "ground.",
+   "mean sea level."
+  ],
+  "a": 1
+ },
+ {
+  "n": 24,
+  "q": "The altimeter can be checked on the ground by setting...",
+  "o": [
+   "QFF and comparing the indication with the airfield elevation.",
+   "QNH and comparing the indication with the airfield elevation.",
+   "QFE and comparing the indication with the airfield elevation.",
+   "QNE and checking that the indication shows zero on the ground."
+  ],
+  "a": 1
+ },
+ {
+  "n": 25,
+  "q": "The barometric altimeter with QFE setting indicates...",
+  "o": [
+   "height above the pressure level at airfield elevation.",
+   "true altitude above MSL.",
+   "height above MSL.",
+   "height above standard pressure 1013.25 hPa."
+  ],
+  "a": 0
+ },
+ {
+  "n": 26,
+  "q": "The barometric altimeter with QNH setting indicates...",
+  "o": [
+   "true altitude above MSL.",
+   "height above standard pressure 1013.25 hPa.",
+   "height above MSL.",
+   "height above the pressure level at airfield elevation."
+  ],
+  "a": 2
+ },
+ {
+  "n": 27,
+  "q": "Given the following information, what is the true altitude?\nQNH: 983 hPa Altitude: FL 85 Outside Air Temperature: ISA - 10°",
+  "o": [
+   "7600 ft",
+   "9400 ft",
+   "7904 ft",
+   "7296 ft"
+  ],
+  "a": 3
+ },
+ {
+  "n": 28,
+  "q": "How can wind speed and wind direction be derived from surface weather charts?",
+  "o": [
+   "By alignment and distance of hypsometric lines",
+   "By alignment and distance of isobaric lines",
+   "By annotations from the text part of the chart",
+   "By alignment of lines of warm- and cold fronts."
+  ],
+  "a": 1
+ },
+ {
+  "n": 29,
+  "q": "Which force causes \"wind\"?",
+  "o": [
+   "Coriolis force",
+   "Thermal force",
+   "Centrifugal force",
+   "Pressure gradient force"
+  ],
+  "a": 3
+ },
+ {
+  "n": 30,
+  "q": "Above the friction layer, with a prevailing pressure gradient, the wind direction is...",
+  "o": [
+   "perpendicular to the isobars.",
+   "at an angle of 30° to the isobars towards low pressure.",
+   "parallel to the isobars.",
+   "perpendicular to the isohypses."
+  ],
+  "a": 2
+ },
+ {
+  "n": 31,
+  "q": "Which of the stated surfaces will reduce the wind speed most due to ground friction?",
+  "o": [
+   "Mountainous areas, vegetation cover",
+   "Flat land, deserted land, no vegetation",
+   "Flat land, lots of vegetation cover",
+   "Oceanic areas"
+  ],
+  "a": 0
+ },
+ {
+  "n": 32,
+  "q": "The movement of air flowing together is called...",
+  "o": [
+   "soncordence.",
+   "divergence.",
+   "subsidence.",
+   "convergence."
+  ],
+  "a": 3
+ },
+ {
+  "n": 33,
+  "q": "The movement of air flowing apart is called...",
+  "o": [
+   "divergence.",
+   "concordence.",
+   "subsidence.",
+   "convergence."
+  ],
+  "a": 0
+ },
+ {
+  "n": 34,
+  "q": "What weather development will result from convergence at ground level?",
+  "o": [
+   "Ascending air and cloud formation",
+   "Ascending air and cloud dissipation",
+   "Descending air and cloud formation",
+   "Descending air and cloud dissipation"
+  ],
+  "a": 0
+ },
+ {
+  "n": 35,
+  "q": "When air masses meet each other head on, how is this referred to and what air movements will follow?",
+  "o": [
+   "Divergence resulting in air being lifted",
+   "Divergence resulting in sinking air",
+   "Convergence resulting in air being lifted",
+   "Convergence resulting in sinking air"
+  ],
+  "a": 2
+ },
+ {
+  "n": 36,
+  "q": "What are the air masses that Central Europe is mainly influenced by?",
+  "o": [
+   "Equatorial and tropical warm air",
+   "Arctic and polar cold air",
+   "Tropical and arctic cold air",
+   "Polar cold air and tropical warm air"
+  ],
+  "a": 3
+ },
+ {
+  "n": 37,
+  "q": "With regard to global circulation within the atmosphere, where does polar cold air meets subtropical warm air?",
+  "o": [
+   "At the equator",
+   "At the geographic poles",
+   "At the polar front",
+   "At the subtropical high pressure belt"
+  ],
+  "a": 2
+ },
+ {
+  "n": 38,
+  "q": "Winds blowing uphill are defined as...",
+  "o": [
+   "subsident winds.",
+   "anabatic winds.",
+   "katabatic winds.",
+   "convergent winds."
+  ],
+  "a": 1
+ },
+ {
+  "n": 39,
+  "q": "Winds blowing downhill are defined as...",
+  "o": [
+   "anabatic winds.",
+   "katabatic winds.",
+   "subsident winds.",
+   "convergent winds."
+  ],
+  "a": 1
+ },
+ {
+  "n": 40,
+  "q": "Air descending behind a mountain range is defined as...",
+  "o": [
+   "katabatic wind.",
+   "anabatic wind.",
+   "divergent wind.",
+   "convergent wind."
+  ],
+  "a": 0
+ },
+ {
+  "n": 41,
+  "q": "\"Foehn\" conditions usually develop with...",
+  "o": [
+   "stability, widespread air blown against a mountain ridge.",
+   "instability, high pressure area with calm wind.",
+   "stability, high pressure area with calm wind.",
+   "instability, widespread air blown against a mountain ridge."
+  ],
+  "a": 0
+ },
+ {
+  "n": 42,
+  "q": "What type of turbulence is typically found close to the ground on the lee side during Foehn conditions?",
+  "o": [
+   "Clear-air turbulence (CAT)",
+   "Thermal turbulence",
+   "Inversion turbulence",
+   "Turbulence with formation of rotor clouds"
+  ],
+  "a": 3
+ },
+ {
+  "n": 43,
+  "q": "Light turbulence always has to be expected...",
+  "o": [
+   "above cumulus clouds due to thermal convection.",
+   "when entering inversions.",
+   "below cumulus clouds due to thermal convection.",
+   "below stratiform clouds in medium layers."
+  ],
+  "a": 2
+ },
+ {
+  "n": 44,
+  "q": "Moderate to severe turbulence has to be expected...",
+  "o": [
+   "below thick cloud layers on the windward side of a mountain range.",
+   "overhead unbroken cloud layers.",
+   "on the lee side of a mountain range when rotor clouds are present.",
+   "with the appearance of extended low stratus clouds (high fog)."
+  ],
+  "a": 2
+ },
+ {
+  "n": 45,
+  "q": "Which answer contains every state of water found in the atmosphere?",
+  "o": [
+   "Liquid, solid, and gaseous",
+   "Liquid",
+   "Gaseous and liquid",
+   "Liquid and solid"
+  ],
+  "a": 0
+ },
+ {
+  "n": 46,
+  "q": "How do dew point and relative humidity change with decreasing temperature?",
+  "o": [
+   "Dew point increases, relative humidity decreases",
+   "Dew point remains constant, relative humidity increases",
+   "Dew point remains constant, relative humidity decreases",
+   "Dew point decreases, relative humidity increases"
+  ],
+  "a": 1
+ },
+ {
+  "n": 47,
+  "q": "How do spread and relative humidity change with increasing temperature?",
+  "o": [
+   "Spread increases, relative humidity increases",
+   "Spread remains constant, relative humidity decreases",
+   "Spread increases, relative humidity decreases",
+   "Spread remains constant, relative humidity increases"
+  ],
+  "a": 2
+ },
+ {
+  "n": 48,
+  "q": "The \"spread\" is defined as...",
+  "o": [
+   "relation of actual to maximum possible humidity of air.",
+   "maximum amount of water vapour that can be contained in air.",
+   "difference between actual temperature and dew point.",
+   "difference between dew point and condensation point."
+  ],
+  "a": 2
+ },
+ {
+  "n": 49,
+  "q": "With other factors remaining constant, decreasing temperature results in...",
+  "o": [
+   "increasing spread and increasing relative humidity.",
+   "decreasing spread and increasing relative humidity.",
+   "increasing spread and decreasing relative humidity.",
+   "decreasing spread and decreasing relative humidity."
+  ],
+  "a": 1
+ },
+ {
+  "n": 50,
+  "q": "What process causes latent heat being released into the upper troposphere?",
+  "o": [
+   "Descending air across widespread areas",
+   "Stabilisation of inflowing air masses",
+   "Cloud forming due to condensation",
+   "Evaporation over widespread water areas"
+  ],
+  "a": 2
+ },
+ {
+  "n": 51,
+  "q": "The saturated adiabatic lapse rate is...",
+  "o": [
+   "higher than the dry adiabatic lapse rate.",
+   "lower than the dry adiabatic lapse rate.",
+   "proportional to the dry adiabatic lapse rate.",
+   "equal to the dry adiabatic lapse rate."
+  ],
+  "a": 1
+ },
+ {
+  "n": 52,
+  "q": "The dry adiabatic lapse rate has a value of...",
+  "o": [
+   "1,0° C / 100 m.",
+   "2° / 1000 ft.",
+   "0,65° C / 100 m.",
+   "0,6° C / 100 m."
+  ],
+  "a": 0
+ },
+ {
+  "n": 53,
+  "q": "The saturated adiabatic lapse rate should be assumed with a mean value of:",
+  "o": [
+   "0° C / 100 m.",
+   "1,0° C / 100 m.",
+   "0,6° C / 100 m.",
+   "2° C / 1000 ft."
+  ],
+  "a": 2
+ },
+ {
+  "n": 54,
+  "q": "What weather conditions may be expected during conditionally unstable conditions?",
+  "o": [
+   "Shallow cumulus clouds with base at medium levels",
+   "Layered clouds up to high levels, prolonged rain or snow",
+   "Towering cumulus, isolated showers of rain or thunderstorms",
+   "Sky clear of clouds, sunshine, low winds"
+  ],
+  "a": 2
+ },
+ {
+  "n": 55,
+  "q": "Which conditions are likely for the formation of advection fog?",
+  "o": [
+   "Warm, humid air cools during a cloudy night",
+   "Warm, humid air moves over a cold surface",
+   "Cold, humid air moves over a warm ocean",
+   "Humidity evaporates from warm, humid ground into cold air"
+  ],
+  "a": 1
+ },
+ {
+  "n": 56,
+  "q": "Clouds are basically distinguished by what types?",
+  "o": [
+   "Cumulus and stratiform clouds",
+   "Layered and lifted clouds",
+   "Thunderstorm and shower clouds",
+   "Stratiform and ice clouds"
+  ],
+  "a": 0
+ },
+ {
+  "n": 57,
+  "q": "Clouds in high layers are referred to as...",
+  "o": [
+   "Cirro-.",
+   "Strato-.",
+   "Alto-.",
+   "Nimbo-."
+  ],
+  "a": 0
+ },
+ {
+  "n": 58,
+  "q": "What factor may affect the top of cumulus clouds?",
+  "o": [
+   "Relative humidity",
+   "The spread",
+   "The presence of an inversion layer",
+   "The absolute humidity"
+  ],
+  "a": 2
+ },
+ {
+  "n": 59,
+  "q": "What factors may indicate a tendency to fog formation?",
+  "o": [
+   "Low spread, increasing temperature",
+   "Low spread, decreasing temperature",
+   "Strong winds, decreasing temperature",
+   "Low pressure, increasing temperature"
+  ],
+  "a": 1
+ },
+ {
+  "n": 60,
+  "q": "What condition may prevent the formation of \"radiation fog\"?",
+  "o": [
+   "Calm wind",
+   "Low spread",
+   "Clear night, no clouds",
+   "Overcast cloud cover"
+  ],
+  "a": 3
+ },
+ {
+  "n": 61,
+  "q": "What process results in the formation of \"advection fog\"?",
+  "o": [
+   "Cold, moist air is being moved across warm ground areas",
+   "Warm, moist air is moved across cold ground areas",
+   "Cold, moist air mixes with warm, moist air",
+   "Prolonged radiation during nights clear of clouds"
+  ],
+  "a": 1
+ },
+ {
+  "n": 62,
+  "q": "What process results in the formation of \"orographic fog\" (\"hill fog\")?",
+  "o": [
+   "Prolonged radiation during nights clear of clouds",
+   "Evaporation from warm, moist ground area into very cold air",
+   "Cold, moist air mixes with warm, moist air",
+   "Warm, moist air is moved across a hill or a mountain range"
+  ],
+  "a": 3
+ },
+ {
+  "n": 63,
+  "q": "What factors are required for the formation of precipitation in clouds?",
+  "o": [
+   "High humidity and high temperatures",
+   "Calm winds and intensive sunlight insolation",
+   "The presence of an inversion layer",
+   "Moderate to strong updrafts"
+  ],
+  "a": 3
+ },
+ {
+  "n": 64,
+  "q": "The formation of medium to large precipitation particles requires...",
+  "o": [
+   "strong wind.",
+   "an inversion layer.",
+   "a high cloud base.",
+   "strong updrafts."
+  ],
+  "a": 3
+ },
+ {
+  "n": 65,
+  "q": "Which type of cloud is associated with prolonged rain?",
+  "o": [
+   "Cirrostratus",
+   "Cumulonimbus",
+   "Altocumulus",
+   "Nimbostratus"
+  ],
+  "a": 3
+ },
+ {
+  "n": 66,
+  "q": "Regarding the type of cloud, precipitation is classified as...",
+  "o": [
+   "showers of snow and rain.",
+   "light and heavy precipitation.",
+   "rain and showers of rain.",
+   "prolonged rain and continuous rain."
+  ],
+  "a": 2
+ },
+ {
+  "n": 67,
+  "q": "How is an air mass described when moving to Central Europe via the Russian continent during winter?",
+  "o": [
+   "Continental tropical air",
+   "Continental polar air",
+   "Maritime polar air",
+   "Maritime tropical air"
+  ],
+  "a": 1
+ },
+ {
+  "n": 68,
+  "q": "The character of an air mass is given by what properties?",
+  "o": [
+   "Temperatures at origin and present region",
+   "Region of origin and track during movement",
+   "Environmental lapse rate at origin",
+   "Wind speed and tropopause height"
+  ],
+  "a": 1
+ },
+ {
+  "n": 69,
+  "q": "What cloud sequence can typically be observed during the passage of a warm front?",
+  "o": [
+   "Squall line with showers of rain and thunderstorms (Cb), gusting wind followed by cumulus clouds with isolated showers of rain",
+   "In coastal areas during daytime wind from the coast and forming of cumulus clouds, dissipation of clouds during evening and night",
+   "Cirrus, thickening altostratus and altocumulus clouds, lowering cloud base with rain, nimbostratus",
+   "Wind becoming calm, dissipation of clouds and warming during summer; formation of extended high fog layers during winter"
+  ],
+  "a": 2
+ },
+ {
+  "n": 70,
+  "q": "What clouds and weather can typically be observed during the passage of a cold front?",
+  "o": [
+   "Wind becoming calm, dissipation of clouds and warming during summer; formation of extended high fog layers during winter",
+   "Strongly developed cumulus clouds (Cb) with showers of rain and thunderstorms, gusting wind followed by cumulus clouds with isolated showers of rain",
+   "Cirrus, thickening altostratus and altocumulus clouds, lowering cloud base with rain, nimbostratus",
+   "In coastal areas during daytime wind from the coast and forming of cumulus clouds, dissipation of clouds during evening and night"
+  ],
+  "a": 1
+ },
+ {
+  "n": 71,
+  "q": "What visual flight conditions can be expected within the warm sector of a polar front low during summer time?",
+  "o": [
+   "Moderate to good visibility, scattered clouds",
+   "Moderate visibility, heavy showers and thunderstorms",
+   "Visibilty less than 1000 m, cloud-covered ground",
+   "Good visibility, some isolated high clouds"
+  ],
+  "a": 0
+ },
+ {
+  "n": 72,
+  "q": "What visual flight conditions can be expected after the passage of a cold front?",
+  "o": [
+   "Good visiblity, formation of cumulus clouds with showers of rain or snow",
+   "Scattered cloud layers, visbility more than 5 km, formation of shallow cumulus clouds",
+   "Medium visibility with lowering cloud bases, onset of prolonged precipitation",
+   "Poor visibility, formation of overcast or ground-covering stratus clouds, snow"
+  ],
+  "a": 0
+ },
+ {
+  "n": 73,
+  "q": "An occlusion line is formed by succeeding...",
+  "o": [
+   "warm air and preceeding warm air.",
+   "cold air and preceeding warm air.",
+   "warm air and preceeding cold air.",
+   "cold air and preceeding cold air."
+  ],
+  "a": 3
+ },
+ {
+  "n": 74,
+  "q": "A boundary between a cold polar air mass and a warm subtropical air mass showing no horizontal displacement is called...",
+  "o": [
+   "cold front.",
+   "stationary front.",
+   "warm front.",
+   "occluded front."
+  ],
+  "a": 1
+ },
+ {
+  "n": 75,
+  "q": "What is the usual direction of movement of a polar front low?",
+  "o": [
+   "To the northwest during winter, to the southwest during summer",
+   "Parallel to the the warm-sector isobars",
+   "Parallel to the warm front line to the south",
+   "To the northeast during winter, to the southeast during summer"
+  ],
+  "a": 1
+ },
+ {
+  "n": 76,
+  "q": "What pressure pattern can be observed during the passage of a polar front low?",
+  "o": [
+   "Falling pressure in front of the warm front, constant pressure within the warm sector, rising pressure behind the cold front",
+   "Falling pressure in front of the warm front, constant pressure within the warm sector, falling pressure behind the cold front",
+   "Rising pressure in front of the warm front, constant pressure within the warm sector, rising pressure behind the cold front",
+   "Rising pressure in front of the warm front, rising pressure within the warm sector, falling pressure behind the cold front"
+  ],
+  "a": 0
+ },
+ {
+  "n": 77,
+  "q": "What pressure pattern can be observed when a cold front is passing?",
+  "o": [
+   "Constant pressure pattern",
+   "Continually increasing pressure",
+   "Shortly decreasing, thereafter increasing pressure",
+   "Continually decreasing pressure"
+  ],
+  "a": 2
+ },
+ {
+  "n": 78,
+  "q": "What change of wind direction can be expected during the passage of a polar front low in Central Europe?",
+  "o": [
+   "Backing wind during passage of the warm front, veering wind during passage of the cold front",
+   "Backing wind during passage of the warm front, backing wind during passage of the cold front",
+   "Veering wind during passage of the warm front, backing wind during passage of the cold front",
+   "Veering wind during passage of the warm front, veering wind during passage of the cold front"
+  ],
+  "a": 3
+ },
+ {
+  "n": 79,
+  "q": "Extensive high pressure areas can be found throughout the year ...",
+  "o": [
+   "in mid latitudes along the polar front",
+   "over oceanic areas at latitues around 30°N/S.",
+   "in tropical areas, close to the equator.",
+   "in areeas showing extensive lifting processes."
+  ],
+  "a": 1
+ },
+ {
+  "n": 80,
+  "q": "What cloud type can typically be observed across widespread high pressure areas during summer?",
+  "o": [
+   "Squall lines and thunderstorms",
+   "Scattered Cu clouds",
+   "Overcast Ns clouds",
+   "Overcast low stratus"
+  ],
+  "a": 1
+ },
+ {
+  "n": 81,
+  "q": "What pressure pattern may result from cold-air inflow in high tropospheric layers?",
+  "o": [
+   "Formation of a low in the upper troposphere",
+   "Formation of a high in the upper troposphere",
+   "Alternating pressure",
+   "Formation of a large ground low"
+  ],
+  "a": 0
+ },
+ {
+  "n": 82,
+  "q": "Cold air inflow in high tropospheric layers may result in...",
+  "o": [
+   "stabilisation and calm weather.",
+   "frontal weather.",
+   "showers and thunderstorms.",
+   "calm weather and cloud dissipation."
+  ],
+  "a": 2
+ },
+ {
+  "n": 83,
+  "q": "How does inflowing cold air affect the shape and vertical distance between pressure layers?",
+  "o": [
+   "Decreasing vertical distance, raise in height (high pressure)",
+   "Decrease in vertical distance, lowering in height (low pressure)",
+   "Increasing vertical distance, raise in height (high pressure)",
+   "Increase in vertical distance, lowering in height (low pressure)"
+  ],
+  "a": 1
+ },
+ {
+  "n": 84,
+  "q": "What weather phenomena have to be expected around an upper-level trough?",
+  "o": [
+   "Development of showers and thunderstorms (Cb)",
+   "Formation of high stratus clouds, ground-covering cloud bases",
+   "Calm weather, formation of lifted fog layers",
+   "Calm wind, forming of shallow cumulus clouds"
+  ],
+  "a": 0
+ },
+ {
+  "n": 85,
+  "q": "What frontal line divides subtropical air from polar cold air, in particular across Central Europe?",
+  "o": [
+   "Warm front",
+   "Cold front",
+   "Occlusion",
+   "Polar front"
+  ],
+  "a": 3
+ },
+ {
+  "n": 86,
+  "q": "What weather conditions can be expected in high pressure areas during summer?",
+  "o": [
+   "Calm weather and cloud dissipation, few high Cu",
+   "Changing weather with passing of frontal lines",
+   "Calm winds and widespread areas with high fog",
+   "Squall lines and thunderstorms"
+  ],
+  "a": 0
+ },
+ {
+  "n": 87,
+  "q": "What weather conditions in Central Europe are typically found in high pressure areas during summer?",
+  "o": [
+   "Large isobar spacing with strong prevailing westerly winds",
+   "Small isobar spacing with calm winds, formation of local wind systems",
+   "Large isobar spacing with calm winds, formation of local wind systems",
+   "Small isobar spacing with strong prevailing northerly winds"
+  ],
+  "a": 2
+ },
+ {
+  "n": 88,
+  "q": "What weather conditions can be expected in high pressure areas during winter?",
+  "o": [
+   "Calm winds and widespread areas with high fog",
+   "Calm weather and cloud dissipation, few high Cu",
+   "Squall lines and thunderstorms",
+   "Changing weather with passing of frontal lines"
+  ],
+  "a": 0
+ },
+ {
+  "n": 89,
+  "q": "What wind conditions can be expected in areas showing large distances between isobars?",
+  "o": [
+   "Variable winds, formation of local wind systems",
+   "Strong prevailing easterly winds with rapid backing",
+   "Strong prevailing westerly winds with rapid veering",
+   "Formation of local wind systems with strong prevailing westerly winds"
+  ],
+  "a": 0
+ },
+ {
+  "n": 90,
+  "q": "What weather conditions can be expected during \"Foehn\" on the windward side of a mountain range?",
+  "o": [
+   "Dissipating clouds with unusual warming, accompanied by strong, gusty winds",
+   "Calm wind and forming of high stratus clouds (high fog)",
+   "Scattered cumulus clouds with showers and thunderstorms",
+   "Layered clouds, mountains obscured, poor visibility, moderate or heavy rain"
+  ],
+  "a": 3
+ },
+ {
+  "n": 91,
+  "q": "Which of the stated wind phenomena will increase in speed since its path is narrowed by mountains?",
+  "o": [
+   "Scirocco",
+   "Mistral",
+   "Passat",
+   "Bora"
+  ],
+  "a": 1
+ },
+ {
+  "n": 92,
+  "q": "What is the name of the the cold, katabatic wind phenomena blowing from northeast into the Adriatic Sea?",
+  "o": [
+   "Scirocco",
+   "Passat",
+   "Bora",
+   "Mistral"
+  ],
+  "a": 2
+ },
+ {
+  "n": 93,
+  "q": "Which of the following conditions are most favourable for ice accretion?",
+  "o": [
+   "Temperatures between 0° C and -12° C, presence of supercooled water droplets (clouds)",
+   "Temperatures between +10° C and -30° C, presence of hail (clouds)",
+   "Temperaturs below 0° C, strong wind, sky clear of clouds",
+   "Temperatures between -20° C and -40° C, presence of ice crystals (Ci clouds)"
+  ],
+  "a": 0
+ },
+ {
+  "n": 94,
+  "q": "What temperatures are most dangerous with respect to aircraft icing?",
+  "o": [
+   "0° to -12° C",
+   "-20° to -40° C",
+   "+5° to -10° C",
+   "+20° to -5° C"
+  ],
+  "a": 0
+ },
+ {
+  "n": 95,
+  "q": "Which type of ice forms by very small water droplets and ice crystals hitting the front surfaces of an aircraft?",
+  "o": [
+   "Hoar frost",
+   "Mixed ice",
+   "Rime ice",
+   "Clear ice"
+  ],
+  "a": 2
+ },
+ {
+  "n": 96,
+  "q": "Which type of ice forms by large, supercooled droplets hitting the front surfaces of an aircraft?",
+  "o": [
+   "Rime ice",
+   "Clear ice",
+   "Mixed ice",
+   "Hoar frost"
+  ],
+  "a": 1
+ },
+ {
+  "n": 97,
+  "q": "What situation may result in the occurrence of severe wind shear?",
+  "o": [
+   "When a shower is visible close to the airfield",
+   "Flying ahead of a warm front with visible Ci clouds",
+   "During final approach, 30 min after a heavy shower has passed the airfield",
+   "Cross-country flying below Cu clouds with about 4 octas coverage"
+  ],
+  "a": 0
+ },
+ {
+  "n": 98,
+  "q": "What conditions are favourable for the formation of thunderstorms?",
+  "o": [
+   "Calm winds and cold air, overcast cloud cover with St or As.",
+   "Clear night over land, cold air and patches of fog",
+   "Warm and dry air, strong inversion layer",
+   "Warm humid air, conditionally unstable environmental lapse rate"
+  ],
+  "a": 3
+ },
+ {
+  "n": 99,
+  "q": "What conditions are mandatory for the formation of thermal thunderstorms?",
+  "o": [
+   "Conditionally unstable atmosphere, high temperature and high humidity",
+   "Conditionally unstable atmosphere, low temperature and low humidity",
+   "Absolutely stable atmosphere, high temperature and high humidity",
+   "Absolutely stable atmosphere, high temperature and low humidity"
+  ],
+  "a": 0
+ },
+ {
+  "n": 100,
+  "q": "With regard to thunderstorms, strong up- and downdrafts appear during the...",
+  "o": [
+   "dissipating stage.",
+   "initial stage.",
+   "thunderstorm stage.",
+   "mature stage."
+  ],
+  "a": 3
+ },
+ {
+  "n": 101,
+  "q": "Which stage of a thunderstorm is dominated by updrafts?",
+  "o": [
+   "Mature stage",
+   "Dissipating stage",
+   "Upwind stage",
+   "Cumulus stage"
+  ],
+  "a": 3
+ },
+ {
+  "n": 102,
+  "q": "What danger is most immenent when an aircraft is hit by lightning?",
+  "o": [
+   "Rapid cabin depressurization and smoke in the cabin",
+   "Disturbed radio communication, static noise signals",
+   "Surface overheat and damage to exposed aircraft parts",
+   "Explosion of electrical equipment in the cockpit"
+  ],
+  "a": 2
+ },
+ {
+  "n": 103,
+  "q": "Heavy downdrafts and strong wind shear close to the ground can be expected...",
+  "o": [
+   "during cold, clear nights with the formation of radiation fog.",
+   "near the rainfall areas of heavy showers or thunderstorms.",
+   "during approach to an airfield at the coast with a strong sea breeze.",
+   "during warm summer days with high, flatted Cu clouds."
+  ],
+  "a": 1
+ },
+ {
+  "n": 104,
+  "q": "What phenomenon is caused by cold air downdrafts with precipitation from a fully developed thunderstorm cloud?",
+  "o": [
+   "Electrical discharge",
+   "Gust front",
+   "Freezing Rain",
+   "Anvil-head top of Cb cloud"
+  ],
+  "a": 1
+ },
+ {
+  "n": 105,
+  "q": "What has to be considered when taking off in a ground inversion?",
+  "o": [
+   "Climb should be performed with the lowest possible speed and maximum power",
+   "During the climb, a sudden increase in speed and climb performance has to be expected",
+   "Due to low temperatures close to the ground, icing has to be expected",
+   "During climb, a sudden decrease in speed and climb performance has to be expected"
+  ],
+  "a": 3
+ },
+ {
+  "n": 106,
+  "q": "What danger is most imminent during an approach to an airfield situated in a valley, with strong wind aloft blowing perpendicular to the mountain ridge?",
+  "o": [
+   "Reduced visibilty, maybe loss of sight to the airfield during final approach",
+   "Formation of medium to heavy clear ice on all aircraft surfaces",
+   "Wind shear during descent, wind direction may change by 180°",
+   "Heavy downdrafts within rainfall areas below thunderstorm clouds"
+  ],
+  "a": 2
+ },
+ {
+  "n": 107,
+  "q": "What kind of reduction in visibility is not very sensitive to changes in temperature?",
+  "o": [
+   "Mist (BR)",
+   "Haze (HZ)",
+   "Patches of fog (BCFG)",
+   "Radiation fog (FG)"
+  ],
+  "a": 1
+ },
+ {
+  "n": 108,
+  "q": "Information about pressure patterns and frontal situation can be found in which chart?",
+  "o": [
+   "hypsometric chart.",
+   "surface weather chart.",
+   "Significant Weather Chart (SWC).",
+   "wind chart."
+  ],
+  "a": 1
+ },
+ {
+  "n": 109,
+  "q": "Which weather chart shows the actual air pressure as in MSL along with pressure centers and fronts?",
+  "o": [
+   "Hypsometric chart",
+   "Surface weather chart",
+   "Wind chart",
+   "Prognostic chart"
+  ],
+  "a": 1
+ },
+ {
+  "n": 110,
+  "q": "What observational technique allows the collection of temperature and dewpoint data throughout the troposphere?",
+  "o": [
+   "Satellite images",
+   "Release of weather balloons",
+   "Weather radar images",
+   "Pressure soundings"
+  ],
+  "a": 1
+ },
+ {
+  "n": 111,
+  "q": "What information can be obtained from satallite images?",
+  "o": [
+   "Turbulence and icing",
+   "Temperature and dew point of environmental air",
+   "Overview of cloud covers and front lines",
+   "Flight visibility, ground visibility, and ground contact"
+  ],
+  "a": 2
+ },
+ {
+  "n": 112,
+  "q": "What chart shows areas of precipitation?",
+  "o": [
+   "Radar picture",
+   "Wind chart",
+   "Satellite picture",
+   "GAFOR"
+  ],
+  "a": 0
+ },
+ {
+  "n": 113,
+  "q": "What information is NOT found on Low-Level Significant Weather Charts (LLSWC)?",
+  "o": [
+   "Information about icing conditions",
+   "Front lines and frontal displacements",
+   "Radar echos of precipitation",
+   "Information about turbulence areas"
+  ],
+  "a": 2
+ },
+ {
+  "n": 114,
+  "q": "Measured pressure distribution in MSL and corresponding frontal systems are displayed by the...",
+  "o": [
+   "Significant Weather Chart (SWC).",
+   "hypsometric chart.",
+   "prognostic chart.",
+   "surface weather chart."
+  ],
+  "a": 3
+ },
+ {
+  "n": 115,
+  "q": "In a METAR, \"heavy rain\" is designated by the identifier...",
+  "o": [
+   "SHRA.",
+   "+RA.",
+   "RA.",
+   "+SHRA."
+  ],
+  "a": 1
+ },
+ {
+  "n": 116,
+  "q": "In a METAR, \"showers of rain\" are designated by the identifier...",
+  "o": [
+   "+SHRA.",
+   "TS.",
+   "SHRA.",
+   "+RA."
+  ],
+  "a": 2
+ },
+ {
+  "n": 117,
+  "q": "What information can be found in the ATIS, but not in a METAR?",
+  "o": [
+   "Approach information, such as ground visibility and cloud base",
+   "Information about mean wind speeds, maximum speeds in gusts if applicable",
+   "Operational information such as runway in use and transition level",
+   "Information about current weather, for example types of precipitation"
+  ],
+  "a": 2
+ },
+ {
+  "n": 118,
+  "q": "Weather and operational information about the destination aerodrome can be obtained during the flight by...",
+  "o": [
+   "VOLMET.",
+   "ATIS.",
+   "PIREP.",
+   "SIGMET."
+  ],
+  "a": 1
+ },
+ {
+  "n": 119,
+  "q": "SIGMET warnings are issued for...",
+  "o": [
+   "airports.",
+   "FIRs / UIRs.",
+   "specific routings.",
+   "countries."
+  ],
+  "a": 1
+ }
+]

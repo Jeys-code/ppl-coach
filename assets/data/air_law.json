@@ -1,0 +1,1157 @@
+[
+ {
+  "n": 1,
+  "q": "Which of the following documents have to be on board for an international flight?\na) Certificate of aircraft registration\nb) Certificate of airworthiness\nc) Airworthiness review certificate\nd) EASA Form-1\ne) Airplane logbook\nf) Appropriate papers for every crew member\ng) Technical logbook",
+  "o": [
+   "d, f, g",
+   "a, b, c, e, f",
+   "a, b, e, g",
+   "b, c, d, e, f, g"
+  ],
+  "a": 1
+ },
+ {
+  "n": 2,
+  "q": "Which area could be crossed with certain restrictions?",
+  "o": [
+   "Dangerous area",
+   "Restricted area",
+   "Prohibited area",
+   "No-fly zone"
+  ],
+  "a": 1
+ },
+ {
+  "n": 3,
+  "q": "Where can the type of restriction for a restricted airspace be found?",
+  "o": [
+   "AIC",
+   "AIP",
+   "ICAO chart 1:500000",
+   "NOTAM"
+  ],
+  "a": 1
+ },
+ {
+  "n": 4,
+  "q": "What is the definition of \"scheduled flights\"?",
+  "o": [
+   "Flights which transport persons or objects periodically and publicly on certain routes",
+   "Flights with a flight plan",
+   "Flights which cross national borders",
+   "Flights which require a flight preparation and flight route planning"
+  ],
+  "a": 0
+ },
+ {
+  "n": 5,
+  "q": "What is the status of the rules and procedures created by the EASA?\n(e.g. Part-FCL, Part-MED)",
+  "o": [
+   "They are part of the EU regulation and legally binding to all EU member states",
+   "They are not legally binding, they only serve as a guide",
+   "They have the same status as ICAO Annexes",
+   "Only after a ratification by individual EU member states they are legally binding"
+  ],
+  "a": 0
+ },
+ {
+  "n": 6,
+  "q": "Which validity does the \"Certificate of Airworthiness\" have?",
+  "o": [
+   "6 months",
+   "12 months",
+   "Unlimited",
+   "12 years"
+  ],
+  "a": 2
+ },
+ {
+  "n": 7,
+  "q": "What is the meaning of the abbreviation \"ARC\"?",
+  "o": [
+   "Airspace Restriction Criteria",
+   "Airworthiness Recurring Control",
+   "Airworthiness Review Certificate",
+   "Airspace Rulemaking Committee"
+  ],
+  "a": 2
+ },
+ {
+  "n": 8,
+  "q": "The \"Certificate of Airworthiness\" is issued by the state...",
+  "o": [
+   "in which the aircraft is registered.",
+   "in which the aircraft is constructed.",
+   "of the residence of the owner.",
+   "in which the airworthiness review is done."
+  ],
+  "a": 0
+ },
+ {
+  "n": 9,
+  "q": "A pilot license issued in accordance with ICAO Annex 1 is valid in...",
+  "o": [
+   "those countries that have accepted this license on application.",
+   "the country where the license was issued.",
+   "the country where the license was acquired.",
+   "all ICAO countries."
+  ],
+  "a": 3
+ },
+ {
+  "n": 10,
+  "q": "What is the subject of ICAO Annex 1?",
+  "o": [
+   "Air traffic services",
+   "Rules of the air",
+   "Operation of aircraft",
+   "Flight crew licensing"
+  ],
+  "a": 3
+ },
+ {
+  "n": 11,
+  "q": "What is the period of validity of a private pilot license (PPL)?",
+  "o": [
+   "24 months",
+   "48 months",
+   "60 months",
+   "Unlimited"
+  ],
+  "a": 3
+ },
+ {
+  "n": 12,
+  "q": "What is the minimum age to obtain a private pilot license?",
+  "o": [
+   "18 years",
+   "17 years",
+   "21 years",
+   "16 years"
+  ],
+  "a": 1
+ },
+ {
+  "n": 13,
+  "q": "What are the minimum requirements among others to acquire a rating for VFR night flights?",
+  "o": [
+   "At least 5 additional flight hours at night, four of them with a flight instructor with at least 1 hour cross-country flight plus 5 solo take-offs and full-stop landings",
+   "At least 5 additional flight hours at night, three of them with a flight instructor with at least 1 hour cross-country flight plus 5 solo take-offs and full-stop landings",
+   "At least 5 additional flight hours at night, three of them with a flight instructor with at least 1 hour cross-country flight plus 10 solo take-offs and full-stop landings",
+   "At least 10 additional flight hours at night, three of them with a flight instructor with at least 1 hour cross-country flight plus 5 solo take-offs and full-stop landings"
+  ],
+  "a": 1
+ },
+ {
+  "n": 14,
+  "q": "The validity of a medical examination certificate class 2 for a 62 years old pilot is...",
+  "o": [
+   "60 Months.",
+   "48 Months.",
+   "24 Months.",
+   "12 Months."
+  ],
+  "a": 3
+ },
+ {
+  "n": 15,
+  "q": "In which way is a SEP (land) rating renewed if you do not meet the required flight time?",
+  "o": [
+   "The required flight experience has to be accumulated under supervision of a flight instructor",
+   "The ATO can renew the rating after a training flight with a flight instructor",
+   "According to the flight experience there have to be several training flights under supervision of an ATO",
+   "A proficiency check with an examiner"
+  ],
+  "a": 3
+ },
+ {
+  "n": 16,
+  "q": "The possession of a european PPL(A) entitles the holder to...",
+  "o": [
+   "act as PIC, and only for flights in aircraft with a MTOW of maximum 2000 kg a compensation may be obtained.",
+   "act as PIC on non-commercial flights without compensation as well as to receive compensation as a flight instrucor.",
+   "act as pilot in commercial and non-commercial flights with single engine aircraft.",
+   "act as pilot on a commercial flight when there are at most 4 people on board."
+  ],
+  "a": 1
+ },
+ {
+  "n": 17,
+  "q": "What is the minimum age to start a private pilot training at a flight school?",
+  "o": [
+   "16 years",
+   "18 years",
+   "21 years",
+   "17 years"
+  ],
+  "a": 0
+ },
+ {
+  "n": 18,
+  "q": "What is the meaning of the abbreviation \"SERA\"?",
+  "o": [
+   "Selective Radar Altimeter",
+   "Standardized European Rules of the Air",
+   "Specialized Radar Approach",
+   "Standard European Routes of the Air"
+  ],
+  "a": 1
+ },
+ {
+  "n": 19,
+  "q": "What is the meaning of the abbreviation \"TRA\"?",
+  "o": [
+   "Transponder Area",
+   "Temporary Reserved Airspace",
+   "Terminal Area",
+   "Temporary Radar Routing Area"
+  ],
+  "a": 1
+ },
+ {
+  "n": 20,
+  "q": "What has to be considered when entering an RMZ?",
+  "o": [
+   "To permanently monitor the radio and if possible to establish radio contact",
+   "The transponder has to be switched on Mode C and squawk 7000",
+   "To obtain a clearance from the local aviation authority",
+   "To obtain a clearance to enter this area"
+  ],
+  "a": 0
+ },
+ {
+  "n": 21,
+  "q": "What condition has to be met during a Special VFR flight?",
+  "o": [
+   "Visual reference to the terrain",
+   "A minimum distance to clouds of 2000 m",
+   "Speed not above 115 kt IAS",
+   "At least 500 m ground visibilty"
+  ],
+  "a": 0
+ },
+ {
+  "n": 22,
+  "q": "What has to be done before entering a TMZ?",
+  "o": [
+   "File a flight plan before the flight",
+   "Switch on the transponder and activate mode A and C or mode S",
+   "Request a clearance before entering",
+   "Switch on the transponder, activate mode A, and squawk \"IDENT\""
+  ],
+  "a": 1
+ },
+ {
+  "n": 23,
+  "q": "What is the meaning of an area marked as \"TMZ\"?",
+  "o": [
+   "Traffic Management Zone",
+   "Touring Motorglider Zone",
+   "Transponder Mandatory Zone",
+   "Transportation Management Zone"
+  ],
+  "a": 2
+ },
+ {
+  "n": 24,
+  "q": "According to ICAO Annex 2, the term \"aerodrome traffic\" is defined as:",
+  "o": [
+   "All traffic on the movement area of an aerodrome and all aircraft flying in the vicinity of an aerodrome.",
+   "All traffic on the manoeuvring area of an aerodrome and all aircraft flying in the vicinity of an aerodrome except aircraft in a visual circuit.",
+   "All traffic on the manoeuvring area of an aerodrome and all aircraft flying in the vicinity of an aerodrome.",
+   "All traffic on the apron and on the manoeuvring area of an aerodrome and all aircraft flying in the vicinity of an aerodrome."
+  ],
+  "a": 2
+ },
+ {
+  "n": 25,
+  "q": "What is the meaning of the abbreviation \"IFR\"?",
+  "o": [
+   "Commercial Flight Rules",
+   "Instrument Meteorological Conditions",
+   "Bad Weather Flight Rules",
+   "Instrument Flight Rules"
+  ],
+  "a": 3
+ },
+ {
+  "n": 26,
+  "q": "A flight is called a \"visual flight\", if the...",
+  "o": [
+   "flight is conducted in visual meteorological conditions.",
+   "visibility in flight is more than 8 km.",
+   "visibility in flight is more than 5 km.",
+   "flight is conducted under visual flight rules.\nIf the flight is conducted under visual flight rules."
+  ],
+  "a": 3
+ },
+ {
+  "n": 27,
+  "q": "What is the meaning of the abbreviation \"VMC\"?",
+  "o": [
+   "Variable meteorological conditions",
+   "Instrument flight conditions",
+   "Visual meteorological conditions",
+   "Visual flight rules"
+  ],
+  "a": 2
+ },
+ {
+  "n": 28,
+  "q": "What is the meaning of the abbreviation \"IMC\"?",
+  "o": [
+   "Instrument flight rules",
+   "Instrument meteorological conditions",
+   "Inter meteorological conditions",
+   "Instrument conditions"
+  ],
+  "a": 1
+ },
+ {
+  "n": 29,
+  "q": "What is the minimum height above an industrial site working with inflammables and explosives?",
+  "o": [
+   "1000 ft above the highest obstacle within a radius of 600 m from the aircraft",
+   "1000 ft above the highest obstacle within a radius of 300 m from the aircraft",
+   "500 ft AGL",
+   "2000 ft AGL"
+  ],
+  "a": 0
+ },
+ {
+  "n": 30,
+  "q": "Two engine-driven aircraft are flying on crossing courses at the same altitude.\nWhich one has to divert?",
+  "o": [
+   "Both have to divert to the left",
+   "The heavier one has to climb",
+   "The lighter one has to climb",
+   "Both have to divert to the right"
+  ],
+  "a": 3
+ },
+ {
+  "n": 31,
+  "q": "While taxiing, two engine-driven aeroplanes face each other direct on opposite courses.\nWhich one has to divert?",
+  "o": [
+   "Both have to divert to the left",
+   "The heavier one has to divert to the right",
+   "Both have to divert to the right",
+   "The heavier one has to divert to the left"
+  ],
+  "a": 2
+ },
+ {
+  "n": 32,
+  "q": "Two aeroplanes are flying on crossing tracks.\nWhich one has to divert?",
+  "o": [
+   "The aircraft which flies from left to right has the right of priority",
+   "Both have to divert to the left",
+   "Both have to divert to the right",
+   "The aircraft which flies from right to left has the right of priority"
+  ],
+  "a": 3
+ },
+ {
+  "n": 33,
+  "q": "What is the difference between \"crossing\" and \"passing\" regarding two aeroplane?",
+  "o": [
+   "When \"crossing\", the angle between the two aeroplanes is more than 70°, when \"passing\", it is smaller",
+   "When \"crossing\", the angle between the two aeroplanes is less than 70°, when \"passing\", it is bigger",
+   "If the difference in speed is more than 30 kt, it is called \"passing\"",
+   "If both pilots can see each other through a side window, it is called \"crossing\""
+  ],
+  "a": 0
+ },
+ {
+  "n": 34,
+  "q": "In airspace \"D\" a Boeing 737 and a Cessna 152 are flying on crossing courses.\nWhich aeroplane has to divert?",
+  "o": [
+   "The aeroplane flying from right to left has priority, the other one has to divert",
+   "The air traffic control (ATC) has to decide which one has to divert",
+   "The Boeing 737, because an airliner has greater power reserves",
+   "The Cessna 152, because IFR and commercial flights have priority"
+  ],
+  "a": 0
+ },
+ {
+  "n": 35,
+  "q": "Which of the following options is NOT a sufficient reason to fly below the required minimum height?",
+  "o": [
+   "Take-off or landing at an aerodrome",
+   "The drop of towed objects at an aerodrome",
+   "Bad weather conditions in the vicinity of an aerodrome",
+   "An approach without landing at an aerodrome"
+  ],
+  "a": 2
+ },
+ {
+  "n": 36,
+  "q": "Which of the following statements concerning the rules of priority is NOT correct?",
+  "o": [
+   "Touring motor gliders with shut-down engine have priority over engine-powered aircraft",
+   "Engine-powered aircraft have priority over engine-powered gliders",
+   "Landing aircraft have priority over starting aircraft",
+   "Aircraft in distress always have priority"
+  ],
+  "a": 1
+ },
+ {
+  "n": 37,
+  "q": "A single-engine piston and a turboprop aeroplane are approaching each other opposite at the same altitude.\nWhich aeroplane has to change its track to avoid a collision?",
+  "o": [
+   "Both aircraft have to alter their tracks to the right",
+   "Both aircraft have to alter their tracks to the left",
+   "The single-engine piston aircraft has to give way to the turboprop aircraft",
+   "The turboprop aircraft has to give way to the single-engine piston aircraft"
+  ],
+  "a": 0
+ },
+ {
+  "n": 38,
+  "q": "Which distances to clouds have to be maintained during a VFR flight in airpaces C, D and E?",
+  "o": [
+   "1500 m horizontally, 1000 ft vertically",
+   "1500 m horizontally, 1000 m vertically",
+   "1000 m horizontally, 300 m vertically",
+   "1000 m horizontally, 1500 ft vertically"
+  ],
+  "a": 0
+ },
+ {
+  "n": 39,
+  "q": "The minimum flight visibility at 5000 ft MSL in airspace B for VFR flights is...",
+  "o": [
+   "1500 m.",
+   "3000 m.",
+   "8000 m.",
+   "5000 m."
+  ],
+  "a": 3
+ },
+ {
+  "n": 40,
+  "q": "What is the minimum flight visibility in airspace \"C\" for an aircraft operating under VFR at 5000 ft MSL?",
+  "o": [
+   "5000 m",
+   "3000 m",
+   "8000 m",
+   "1500 m"
+  ],
+  "a": 0
+ },
+ {
+  "n": 41,
+  "q": "What is the minimum flight visibility in airspace \"C\" for an aircraft operating under VFR at 7000 ft MSL?",
+  "o": [
+   "3000 m",
+   "1500 m",
+   "8000 m",
+   "5000 m"
+  ],
+  "a": 3
+ },
+ {
+  "n": 42,
+  "q": "What is the minimum flight visibility in airspace \"C\" for an aircraft operating under VFR at FL110?",
+  "o": [
+   "8000 m",
+   "3000 m",
+   "1500 m",
+   "5000 m"
+  ],
+  "a": 0
+ },
+ {
+  "n": 43,
+  "q": "What is the minimum flight visibility in airspace \"C\" for an aircraft operating under VFR at FL125?",
+  "o": [
+   "3000 m",
+   "8000 m",
+   "5000 m",
+   "1500 m"
+  ],
+  "a": 1
+ },
+ {
+  "n": 44,
+  "q": "What are the minimum distances to clouds for a VFR flight in airspace \"B\"?",
+  "o": [
+   "Horizontally 1.000 m, vertically 300 m",
+   "Horizontally 1.000 m, vertically 1.500 ft",
+   "Horizontally 1.500 m, vertically 1.000 m",
+   "Horizontally 1.500 m, vertically 300 m"
+  ],
+  "a": 3
+ },
+ {
+  "n": 45,
+  "q": "What is the minimum flight visibility in airspace \"C\" below FL 100 for an aircraft operating under VFR?",
+  "o": [
+   "5 km",
+   "1.5 km",
+   "8 km",
+   "10 km"
+  ],
+  "a": 0
+ },
+ {
+  "n": 46,
+  "q": "What is the minimum flight visibility in airspace \"C\" at and above FL 100 for an aircraft operating under VFR?",
+  "o": [
+   "10 km",
+   "5 km",
+   "1.5 km",
+   "8 km"
+  ],
+  "a": 3
+ },
+ {
+  "n": 47,
+  "q": "The term \"ceiling\" is defined as the...",
+  "o": [
+   "height of the base of the highest layer of clouds covering more than half of the sky below 20000 ft.",
+   "height of the base of the lowest layer of clouds covering more than half of the sky below 10000 ft.",
+   "altitude of the base of the lowest layer of clouds covering more than half of the sky below 20000 ft.",
+   "height of the base of the lowest layer of clouds covering more than half of the sky below 20000 ft."
+  ],
+  "a": 3
+ },
+ {
+  "n": 48,
+  "q": "State the minimum weather conditions to enter a control zone (airspace \"D\") under special VFR conditions for a fixed-wing aircraft?",
+  "o": [
+   "Ground visibility at least 800 m Flight visibility at least 800 m Ceiling not below 600 ft Visual contact to the ground must be maintained The aircraft must remain always clear of clouds.",
+   "Ground visibility at least 5 km Flight visibility at least 5 km Ceiling not below 1500 ft Visual contact to the ground must be maintained The aircraft must remain always clear of clouds.",
+   "Ground visibility at least 1,5 km Flight visibility at least 1,5 km Ceiling not below 600 ft Visual contact to the ground must be maintained The aircraft must remain always clear of clouds.",
+   "Ground visibility at least 1,5 km Flight visibility at least 1,5 km Ceiling not below 1000 ft Visual contact to the ground must be maintained The aircraft must remain always clear of clouds."
+  ],
+  "a": 2
+ },
+ {
+  "n": 49,
+  "q": "Being intercepted by a military aircraft at daytime, what is the meaning of the following signal:\nAlternating movement of the ailerons, normally left of the intercepted aircraft, followed by a smooth turn to the left?",
+  "o": [
+   "Follow me",
+   "Prepare for a safety landing, you have entered a prohibited area",
+   "You are entering a restricted area, leave the airspace immediately",
+   "You are clear of any restricted or reserved airspaces, you can continue on your heading"
+  ],
+  "a": 0
+ },
+ {
+  "n": 50,
+  "q": "Being intercepted by a military aircraft at daytime, what is the meaning of the following signal:\nA sudden heading change of 90 degrees or more and a pull-up of the aircraft without crossing the track of the intercepted aircraft?",
+  "o": [
+   "You are entering a restricted area, leave the airspace immediately",
+   "You may continue your flight",
+   "Follow me, i will bring you to the next suitable airfield",
+   "Prepare for a safety landing, you have entered a prohibited area"
+  ],
+  "a": 1
+ },
+ {
+  "n": 51,
+  "q": "The altimeter is switched from local QNH to 1013.25 hPa...",
+  "o": [
+   "when descending below FL 100.",
+   "when climbing above the transition altitude.",
+   "at 4000 ft.",
+   "at the decision height."
+  ],
+  "a": 1
+ },
+ {
+  "n": 52,
+  "q": "During a flight at FL 80, the altimeter setting has to be...",
+  "o": [
+   "1013.25 hPa.",
+   "local QFE.",
+   "1030.25 hPa.",
+   "local QNH."
+  ],
+  "a": 0
+ },
+ {
+  "n": 53,
+  "q": "What is the purpose of the semi-circular rule?",
+  "o": [
+   "To fly without a filed flight plan in prescribed zones published in the AIP",
+   "To avoid collisions by suspending turning manoeuvres",
+   "To allow safe climbing or descending in a holding pattern",
+   "To avoid collisions by reducing the probability of opposing traffic at the same altitude"
+  ],
+  "a": 3
+ },
+ {
+  "n": 54,
+  "q": "Which of the following options are possible SSR-Transponder modes?",
+  "o": [
+   "B, R, S",
+   "B, C, V",
+   "A, C, R",
+   "A, C, S"
+  ],
+  "a": 3
+ },
+ {
+  "n": 55,
+  "q": "A transponder with the ability to send the current pressure level is a...",
+  "o": [
+   "pressure-decoder.",
+   "mode C or S transponder.",
+   "transponder approved for airspace \"B\".",
+   "mode A transponder."
+  ],
+  "a": 1
+ },
+ {
+  "n": 56,
+  "q": "Which transponder code indicates a loss of radio communication?",
+  "o": [
+   "7000",
+   "2000",
+   "7600",
+   "7700"
+  ],
+  "a": 2
+ },
+ {
+  "n": 57,
+  "q": "Which transponder code should be set during a radio failure without any request?",
+  "o": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "a": 1
+ },
+ {
+  "n": 58,
+  "q": "Which transponder code has to be set unrequested during an emergency?",
+  "o": [
+   "7700",
+   "7600",
+   "7500",
+   "7000"
+  ],
+  "a": 0
+ },
+ {
+  "n": 59,
+  "q": "The \"IDENT\" button on the transponder has to be used...",
+  "o": [
+   "only once after a direct request by the ATC.",
+   "without any request before entering airspace C, D or E.",
+   "without any request before entering a CTA.",
+   "three times to indicate a radio failure."
+  ],
+  "a": 0
+ },
+ {
+  "n": 60,
+  "q": "Which air traffic service is responsible for the safe conduct of flights?",
+  "o": [
+   "FIS (flight information service)",
+   "ATC (air traffic control)",
+   "AIS (aeronautical information service)",
+   "ALR (alerting service)"
+  ],
+  "a": 1
+ },
+ {
+  "n": 61,
+  "q": "Air traffic control service is conducted by which services?",
+  "o": [
+   "TWR (aerodrome control service) APP (approach control service) ACC (area control service)",
+   "FIS (flight information service) AIS (aeronautical information service) AFS (aeronautical fixed telecommunication service)",
+   "APP (approach control service) ACC (area control service) FIS (flight information service)",
+   "ALR (alerting service) SAR (search and rescue service) TWR (aerodrome control service)"
+  ],
+  "a": 0
+ },
+ {
+  "n": 62,
+  "q": "Which answer is correct with regard to separation in airspace \"E\"?",
+  "o": [
+   "VFR traffic is separated from VFR and IFR traffic",
+   "IFR traffic is separated only from VFR traffic",
+   "VFR traffic is not separated from any other traffic",
+   "VFR traffic is separated only from IFR traffic"
+  ],
+  "a": 2
+ },
+ {
+  "n": 63,
+  "q": "Which air traffic services can be expected within an FIR (flight information region)?",
+  "o": [
+   "ATC (air traffic control) FIS (flight information service)",
+   "ATC (air traffic control) AIS (aeronautical information service)",
+   "FIS (flight information service) ALR (alerting service)",
+   "AIS (aeronautical information service) SAR (search and rescue)"
+  ],
+  "a": 2
+ },
+ {
+  "n": 64,
+  "q": "A pilot can contact FIS (flight information service)...",
+  "o": [
+   "by a personal visit.",
+   "via internet.",
+   "via radio communication.",
+   "via telephone."
+  ],
+  "a": 2
+ },
+ {
+  "n": 65,
+  "q": "What is the correct phrase with respect to wake turbulence to indicate that a light aircraft is following an aircraft of a higher wake turbulence category?",
+  "o": [
+   "Caution wake turbulence",
+   "Danger jet blast",
+   "Attention propwash",
+   "Be careful wake winds"
+  ],
+  "a": 0
+ },
+ {
+  "n": 66,
+  "q": "Which of the following options states a correct position report?",
+  "o": [
+   "DEABC over \"N\" in FL 2500 ft",
+   "DEABC over \"N\" at 35",
+   "DEABC, \"N\", 2500 ft",
+   "DEABC reaching \"N\""
+  ],
+  "a": 2
+ },
+ {
+  "n": 67,
+  "q": "What is the meaning of the abbreviation \"AIREP\"?",
+  "o": [
+   "Aeronautical instrument requirement report",
+   "Aeronautical information report",
+   "Aircraft report",
+   "Automatic identification report"
+  ],
+  "a": 2
+ },
+ {
+  "n": 68,
+  "q": "What information is provided in the general part (GEN) of the AIP?",
+  "o": [
+   "Access restrictions for airfields, passenger controls, requirements for pilots, license samples and validity periods",
+   "Warnings for aviation, ATS airspaces and routes, restricted and dangerous airspaces",
+   "Table of content, classification of airfields with corresponding maps, approach charts, taxi charts, restricted and dangerous airspaces",
+   "Map icons, list of radio nav aids, time for sunrise and sunset, airport fees, air traffic control fees"
+  ],
+  "a": 3
+ },
+ {
+  "n": 69,
+  "q": "Which are the different parts of the Aeronautical Information Publication (AIP)?",
+  "o": [
+   "GEN COM MET",
+   "GEN ENR AD",
+   "GEN MET RAC",
+   "GEN AGA COM"
+  ],
+  "a": 1
+ },
+ {
+  "n": 70,
+  "q": "What information is provided in the part \"AD\" of the AIP?",
+  "o": [
+   "Table of content, classification of airfields with corresponding maps, approach charts, taxi charts",
+   "Map icons, list of radio nav aids, time for sunrise and sunset, airport fees, air traffic control fees",
+   "Access restrictions for airfields, passenger controls, requirements for pilots, license samples and validity periods",
+   "Warnings for aviation, ATS airspaces and routes, restricted and dangerous airspaces."
+  ],
+  "a": 0
+ },
+ {
+  "n": 71,
+  "q": "The shown NOTAM is valid until...\nA1024/13 A) LOWW B) 1305211200 C) 1305211400 E) STOCKERAU VOR STO 113.00 UNSERVICEABLE.",
+  "o": [
+   "13/10/2013 00:00 UTC.",
+   "21/05/2013 14:00 UTC.",
+   "13/05/2013 12:00 UTC.",
+   "21/05/2014 13:00 UTC."
+  ],
+  "a": 1
+ },
+ {
+  "n": 72,
+  "q": "A Pre-Flight Information Bulletin (PIB) is a presentation of current...",
+  "o": [
+   "ICAO information of operational significance prepared after the flight.",
+   "NOTAM information of operational significance prepared prior to flight.",
+   "AIP information of operational significance prepared prior to flight.",
+   "AIC information of operational significance prepared after the flight."
+  ],
+  "a": 1
+ },
+ {
+  "n": 73,
+  "q": "The term \"aerodrome elevation\" is defined as...",
+  "o": [
+   "the lowest point of the landing area.",
+   "the highest point of the landing area.",
+   "the highest point of the apron.",
+   "the average value of the height of the manoeuvring area."
+  ],
+  "a": 1
+ },
+ {
+  "n": 74,
+  "q": "The term \"runway\" is defined as a...",
+  "o": [
+   "rectangular area on a land or water aerodrome prepared for the landing and take-off of aircraft.",
+   "rectangular area on a land aerodrome prepared for the landing and take-off of helicopters.",
+   "round area on an aerodrome prepared for the landing and take-off of aircraft.",
+   "rectangular area on a land aerodrome prepared for the landing and take-off of aircraft."
+  ],
+  "a": 3
+ },
+ {
+  "n": 75,
+  "q": "Which statement is correct with regard to the term \"taxi holding point\"?",
+  "o": [
+   "A taxi holding point is an area where the aircraft must stop unless further permission to proceed is given",
+   "A taxi holding point is designed to indicate the beginning of the safety area and may be crossed when a taxi clearance is given",
+   "A taxi holding point is only to be observed for IFR traffic if instrument weather conditions are prevailing",
+   "A taxi holding point is the point at which the aircraft must stop unless further permission to proceed is given"
+  ],
+  "a": 3
+ },
+ {
+  "n": 76,
+  "q": "What information is provided by a SNOWTAM?",
+  "o": [
+   "Notifications of runway/taxiway/apron status with respect to snow, ice, and standing water",
+   "Information which can not be listed in the AIP",
+   "Special NOTAM, especially urgent NOTAM information",
+   "Special information on recent changes on ICAO maps"
+  ],
+  "a": 0
+ },
+ {
+  "n": 77,
+  "q": "What does the reported runway condition \"WET\" mean?",
+  "o": [
+   "The surface of the runway is soaked, but there are no significant patches of standing water",
+   "The runway is clear of water, ice, and snow",
+   "A large part of the surface is flooded",
+   "Some water patches are visible"
+  ],
+  "a": 0
+ },
+ {
+  "n": 78,
+  "q": "What does the reported runway condition \"DAMP\" mean?",
+  "o": [
+   "The runway is clear of water, ice, and snow",
+   "Wet surface, but no significant puddles are visible",
+   "A large part of the surface is flooded",
+   "Change of colour on the surface due to moisture"
+  ],
+  "a": 3
+ },
+ {
+  "n": 79,
+  "q": "What does \"WATER PATCHES\" mean regarding the reported runway condition?",
+  "o": [
+   "Wet surface, but no significant patches are visible",
+   "The runway is clear of water, ice, and snow",
+   "A large part of the surface is flooded",
+   "Patches of standing water are visible"
+  ],
+  "a": 3
+ },
+ {
+  "n": 80,
+  "q": "How can a wind direction indicator be marked for better visibility?",
+  "o": [
+   "The wind direction indicator could be located on a big black surface.",
+   "The wind direction indicator could be surrounded by a white circle.",
+   "The wind direction indicator may be mounted on top of the control tower.",
+   "The wind direction indicator could be made from green materials."
+  ],
+  "a": 1
+ },
+ {
+  "n": 81,
+  "q": "What is the meaning of a flashing red light signal at a controlled aerodrome directed to an aircraft in flight?",
+  "o": [
+   "Return for landing, followed by steady green at the appropriate time",
+   "Airport unsafe, do not land",
+   "Cleared to land",
+   "Give way to other aircraft and continue circling"
+  ],
+  "a": 1
+ },
+ {
+  "n": 82,
+  "q": "What is the meaning of a flashing green light signal at a controlled aerodrome directed to an aircraft in flight?",
+  "o": [
+   "Return for landing, followed by steady green at the appropriate time",
+   "Give way to other aircraft and continue circling",
+   "Cleared to land",
+   "Airport unsafe, do not land"
+  ],
+  "a": 0
+ },
+ {
+  "n": 83,
+  "q": "What is the meaning of a steady green light signal at a controlled aerodrome directed to an aircraft in flight?",
+  "o": [
+   "Return for landing, followed by steady green at the appropriate time",
+   "Airport unsafe, do not land",
+   "Cleared to land",
+   "Give way to other aircraft and continue circling"
+  ],
+  "a": 2
+ },
+ {
+  "n": 84,
+  "q": "What is the meaning of a flashing white light signal at a controlled aerodrome directed to an aircraft on ground?",
+  "o": [
+   "Cleared for take-off",
+   "Return to starting point",
+   "Cleared to taxi",
+   "Clear the taxiway / runway"
+  ],
+  "a": 1
+ },
+ {
+  "n": 85,
+  "q": "What is the meaning of a flashing red light signal at a controlled aerodrome directed to an aircraft on ground?",
+  "o": [
+   "Cleared to taxi",
+   "Immediately taxi clear of runway in use",
+   "Return to starting point",
+   "Cleared for take-off"
+  ],
+  "a": 1
+ },
+ {
+  "n": 86,
+  "q": "What is the meaning of a flashing green light signal at a controlled aerodrome directed to an aircraft on ground?",
+  "o": [
+   "Cleared for take-off",
+   "Cleared to taxi",
+   "Land at this airport and proceed to the apron",
+   "Return to starting point"
+  ],
+  "a": 1
+ },
+ {
+  "n": 87,
+  "q": "Of what shape is a landing direction indicator?",
+  "o": [
+   "A straight arrow",
+   "An angled arrow",
+   "T",
+   "L"
+  ],
+  "a": 2
+ },
+ {
+  "n": 88,
+  "q": "What is the purpose of the signal square at an aerodrome?",
+  "o": [
+   "It contains special symbols to indicate the conditions at the aerodrome visually to over-flying aircraft",
+   "It is a specially marked area to pick up or drop towing objects",
+   "Aircraft taxi to this square to get light signals for taxi and take-off clearance",
+   "It is an illuminated area on which search and rescue and fire fighting vehicles are placed"
+  ],
+  "a": 0
+ },
+ {
+  "n": 89,
+  "q": "In which way should a pilot confirm received light signals in flight?",
+  "o": [
+   "Apply some changes of RPM",
+   "Apply some changes of the rudder",
+   "Rock the wings (in the daytime)",
+   "Apply some fast pitch changes"
+  ],
+  "a": 2
+ },
+ {
+  "n": 90,
+  "q": "What is the meaning of a steady red light signal at a controlled aerodrome directed to an aircraft on ground?",
+  "o": [
+   "Return to starting point",
+   "Land at this airport and proceed to apron",
+   "Stop",
+   "Clear the taxiway / runway"
+  ],
+  "a": 2
+ },
+ {
+  "n": 91,
+  "q": "How are two parallel runways designated?",
+  "o": [
+   "The left runway gets the suffix \"L\", the right runway remains unchanged",
+   "The left runway gets the suffix \"-1\", the right runway \"-2\"",
+   "The left runway remains unchanged, the right runway designator is increased by 1",
+   "The left runway gets the suffix \"L\", the right runway \"R\""
+  ],
+  "a": 3
+ },
+ {
+  "n": 92,
+  "q": "According to ICAO Anex 14, which is the colour marking of a runway?",
+  "o": [
+   "Yellow",
+   "Blue",
+   "Green",
+   "White"
+  ],
+  "a": 3
+ },
+ {
+  "n": 93,
+  "q": "What is indicated by a pattern of longitudinal stripes of uniform dimensions disposed symmetrically about the centerline of a runway?",
+  "o": [
+   "At this point the glide path of an ILS hits the runway",
+   "Do not touch down behind them",
+   "Do not touch down before them",
+   "A ground roll could be started from this position"
+  ],
+  "a": 2
+ },
+ {
+  "n": 94,
+  "q": "Which runway designators are correct for 2 parallel runways?",
+  "o": [
+   "\"18\" and \"18-2\"",
+   "\"26\" and \"26R\"",
+   "\"06L\" and \"06R\"",
+   "\"24\" and \"25\""
+  ],
+  "a": 2
+ },
+ {
+  "n": 95,
+  "q": "What is a \"PAPI\" (Precision Approach Path Indicator)?",
+  "o": [
+   "An instrumental aid that provides guidance information to help a pilot acquire and maintain the correct approach to an aerodrome or an airport",
+   "A visual aid that provides guidance information to help a pilot acquire and maintain the correct departure track when departing from an aerodrome or an airport",
+   "A visual aid that provides guidance information to help a tower controller acquire and maintain the correct approach to an aerodrome or an airport",
+   "A visual aid that provides guidance information to help a pilot acquire and maintain the correct glidepath to an aerodrome or an airport"
+  ],
+  "a": 3
+ },
+ {
+  "n": 96,
+  "q": "An aerodrome beacon (ABN) is a...",
+  "o": [
+   "rotating beacon installed at an airport or aerodrome to indicate its location to aircraft pilots from the air.",
+   "rotating beacon installed at the beginning of the final approach to indicate its location to aircraft pilots from the air.",
+   "fixed beacon installed at an airport or aerodrome to indicate its location to aircraft pilots from the air.",
+   "rotating beacon installed at an airport or aerodrome to indicate its location to aircraft pilots from the ground."
+  ],
+  "a": 0
+ },
+ {
+  "n": 97,
+  "q": "Which is the colour of runway edge lights?",
+  "o": [
+   "Red",
+   "White",
+   "Blue",
+   "Green"
+  ],
+  "a": 1
+ },
+ {
+  "n": 98,
+  "q": "Which is the colour of runway end lights?",
+  "o": [
+   "White",
+   "Red",
+   "Blue",
+   "Green"
+  ],
+  "a": 1
+ },
+ {
+  "n": 99,
+  "q": "What is the meaning of \"DETRESFA\"?",
+  "o": [
+   "Alerting phase",
+   "Distress phase",
+   "Rescue phase",
+   "Uncertainty phase"
+  ],
+  "a": 1
+ },
+ {
+  "n": 100,
+  "q": "Who provides search and rescue service?",
+  "o": [
+   "International approved organisations",
+   "Both military and civil organisations",
+   "Only civil organisations",
+   "Only military organisations"
+  ],
+  "a": 1
+ },
+ {
+  "n": 101,
+  "q": "Which meaning does the search and rescue signal \"X\" have when displayed on the ground?",
+  "o": [
+   "Unable to proceed",
+   "Need food and water",
+   "Indicates the direction to proceed",
+   "Send a doctor"
+  ],
+  "a": 3
+ },
+ {
+  "n": 102,
+  "q": "Which meaning does the search and rescue signal \"V\" have when displayed on the ground?",
+  "o": [
+   "Indicates the direction to proceed",
+   "Serious injuries, send a doctor",
+   "Unable to proceed",
+   "Need help"
+  ],
+  "a": 3
+ },
+ {
+  "n": 103,
+  "q": "How can a pilot confirm a search and rescue signal on ground in flight?",
+  "o": [
+   "Push the rudder in both directions multiple times",
+   "Deploy and retract the landing flaps multiple times",
+   "Rock the wings",
+   "Fly in a parabolic flight path multiple times"
+  ],
+  "a": 2
+ },
+ {
+  "n": 104,
+  "q": "With respect to aircraft accident and incident investigation, what are the three categories regarding aircraft occurrences?",
+  "o": [
+   "Incident Serious incident Accident",
+   "Event Crash Disaster",
+   "Happening Event Serious event",
+   "Event Serious event Accident"
+  ],
+  "a": 0
+ },
+ {
+  "n": 105,
+  "q": "What is the primary purpose of an aircraft accident investigation?",
+  "o": [
+   "To work for the public prosecutor and help to follow-up flight accidents",
+   "To Determine the guilty party and draw legal consequences",
+   "To identify the reasons and work out safety recommendations",
+   "To clarify questions of liability within the meaning of compensation for passengers"
+  ],
+  "a": 2
+ }
+]

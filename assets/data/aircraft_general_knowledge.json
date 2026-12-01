@@ -1,0 +1,112 @@
+[
+  {
+    "n": 1,
+    "q": "How is referred to a tubular steel construction with a non self-supporting skin?",
+    "o": [
+      "Semi-monocoque construction.",
+      "Grid construction",
+      "Monocoque construction",
+      "Honeycomb structure"
+    ],
+    "a": 1
+  },
+  {
+    "n": 2,
+    "q": "The thickness of the wing is defined as the distance between the lower and the upper side of the wing at the...",
+    "o": [
+      "most outer part of the wing.",
+      "thinnest part of the wing.",
+      "most inner part of the wing.",
+      "thickest part of the wing."
+    ],
+    "a": 3
+  },
+  {
+    "n": 3,
+    "q": "Primary fuselage structures of wood or metal planes are usually made up by what components?",
+    "o": [
+      "Frames and stringer",
+      "Covers, stringers and forming parts",
+      "Girders, rips and stringers",
+      "Rips, frames and covers"
+    ],
+    "a": 0
+  },
+  {
+    "n": 4,
+    "q": "A construction made of frames and stringer with a supporting skin is called...",
+    "o": [
+      "Semi-monocoque construction.",
+      "Grid construction.",
+      "Wood- or mixed construction.",
+      "Honeycomb structure."
+    ],
+    "a": 0
+  },
+  {
+    "n": 5,
+    "q": "Which wing configuration is shown in the attachment? See figure (AGK-002)",
+    "o": [
+      "High wing",
+      "Strut-braced high wing",
+      "Mid wing",
+      "Low wing"
+    ],
+    "a": 1
+  },
+  {
+    "n": 6,
+    "q": "The speed of sound is determined only by:",
+    "o": [
+      "density.",
+      "humidity.",
+      "pressure.",
+      "temperature."
+    ],
+    "a": 3
+  },
+  {
+    "n": 7,
+    "q": "Which statement with respect to the speed of sound is correct?",
+    "o": [
+      "Is independent of altitude.",
+      "Increases always if the density of the air decreases.",
+      "Doubles if the temperature increases from 9° to 36° Centigrade.",
+      "Varies with the square root of the absolute temperature."
+    ],
+    "a": 3
+  },
+  {
+    "n": 8,
+    "q": "What is the relationship between the Speed of Sound a and Absolute Temperature T ?",
+    "o": [
+      "a is inversely proportional to the square of T .",
+      "a is proportional to the square root of T .",
+      "a is proportional to the square of T .",
+      "a is inversely proportional to the square root of T ."
+    ],
+    "a": 1
+  },
+  {
+    "n": 9,
+    "q": "How does the speed of sound change with changing altitude in International Standard Atmosphere ISA conditions? As the altitude increases, the speed of sound…",
+    "o": [
+      "increases in the troposphere.",
+      "decreases in the lower part of the stratosphere.",
+      "increases in the lower part of the stratosphere.",
+      "decreases in the troposphere."
+    ],
+    "a": 3
+  },
+  {
+    "n": 10,
+    "q": "The formula for the Mach number is: (a = speed of sound)",
+    "o": [
+      "M = TAS / a.",
+      "M = TAS * a.",
+      "M = a / TAS.",
+      "M = IAS / a."
+    ],
+    "a": 0
+  }
+]

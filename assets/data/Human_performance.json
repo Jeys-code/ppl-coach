@@ -1,0 +1,772 @@
+[
+ {
+  "n": 1,
+  "q": "The majority of aviation accidents are caused by...",
+  "o": [
+   "human failure.",
+   "technical failure.",
+   "meteorological influences.",
+   "geographical influences."
+  ],
+  "a": 0
+ },
+ {
+  "n": 2,
+  "q": "The \"swiss cheese model\" can be used to explain the...",
+  "o": [
+   "error chain.",
+   "state of readiness of a pilot.",
+   "procedure for an emergency landing.",
+   "optimal problem solution."
+  ],
+  "a": 0
+ },
+ {
+  "n": 3,
+  "q": "Which two parameters have to be considered in a risk assessment?",
+  "o": [
+   "Severity of outcome and amount insured",
+   "Probability of occurrence and own experience",
+   "Level of familiarity and regulations",
+   "Probability of occurrence and severity of outcome"
+  ],
+  "a": 3
+ },
+ {
+  "n": 4,
+  "q": "What is the percentage of oxygen in the atmosphere at 6000 ft?",
+  "o": [
+   "78 %",
+   "12 %",
+   "18.9 %",
+   "21 %"
+  ],
+  "a": 3
+ },
+ {
+  "n": 5,
+  "q": "Which gas law is responsible for the decompression sickness (DCS)?",
+  "o": [
+   "Boyle-Mariotte's gas law",
+   "Henry's gas law",
+   "Dalton's gas law",
+   "Bohr's gas law"
+  ],
+  "a": 1
+ },
+ {
+  "n": 6,
+  "q": "What is the percentage of nitrogen in the atmosphere?",
+  "o": [
+   "21 %",
+   "0.1 %",
+   "78 %",
+   "1 %"
+  ],
+  "a": 2
+ },
+ {
+  "n": 7,
+  "q": "At which altitude is the atmospheric pressure half the MSL value (1013 hPa)?",
+  "o": [
+   "18000 ft",
+   "5000 ft",
+   "22000 ft",
+   "10000 ft"
+  ],
+  "a": 0
+ },
+ {
+  "n": 8,
+  "q": "Air consists of oxygen, nitrogen and other gases.\nWhat is the approximate percentage of the other gases?",
+  "o": [
+   "21 %",
+   "1 %",
+   "78 %",
+   "0.1 %"
+  ],
+  "a": 1
+ },
+ {
+  "n": 9,
+  "q": "Carbon monoxide poisoning can be caused by...",
+  "o": [
+   "smoking.",
+   "little sleep.",
+   "alcohol.",
+   "unhealthy food."
+  ],
+  "a": 0
+ },
+ {
+  "n": 10,
+  "q": "What does the term \"Red-out\" mean?",
+  "o": [
+   "Rash during decompression sickness",
+   "Falsified colour perception during sunrise and sunset",
+   "\"Red vision\" during negative g-loads",
+   "Anaemia caused by an injury"
+  ],
+  "a": 2
+ },
+ {
+  "n": 11,
+  "q": "Which kind of risks are associated with the use of handheld pulse oximeters?",
+  "o": [
+   "Pulse oximeters do not work below 10000 ft",
+   "Hyperventilation is not detected by a pulse oximeter",
+   "Pulse oximeters can interfere with the avionics",
+   "A pulse oximeter can be only used twice"
+  ],
+  "a": 1
+ },
+ {
+  "n": 12,
+  "q": "Carbon monoxide poisoning can be caused by...",
+  "o": [
+   "fuel or hydraulic fluids.",
+   "Pitot icing.",
+   "cracks in the heat exchanger.",
+   "generator failure."
+  ],
+  "a": 2
+ },
+ {
+  "n": 13,
+  "q": "Which of the following is NOT a symptom of hyperventilaton?",
+  "o": [
+   "Spasm",
+   "Disturbance of consciousness",
+   "Cyanose",
+   "Tingling"
+  ],
+  "a": 2
+ },
+ {
+  "n": 14,
+  "q": "Which of the following symptoms may indicate hypoxia?",
+  "o": [
+   "Joint pain in knees and feet",
+   "Blue marks all over the body",
+   "Muscle cramps in the upper body area",
+   "Blue discolouration of lips and fingernails"
+  ],
+  "a": 3
+ },
+ {
+  "n": 15,
+  "q": "Which of the human senses is most influenced by hypoxia?",
+  "o": [
+   "The visual perception (vision)",
+   "The auditory perception (hearing)",
+   "The oltfactory perception (smell)",
+   "The tactile perception (sense of touch)"
+  ],
+  "a": 0
+ },
+ {
+  "n": 16,
+  "q": "From which altitude on does the body usually react to the decreasing atmospheric pressure?",
+  "o": [
+   "12000 feet",
+   "7000 feet",
+   "2000 feet",
+   "10000 feet"
+  ],
+  "a": 1
+ },
+ {
+  "n": 17,
+  "q": "Which altitude marks the lower limit where the the body is unable to completely compensate the effects of the low atmospheric pressure?",
+  "o": [
+   "12000 feet",
+   "22000 feet",
+   "5000 feet",
+   "7000 feet"
+  ],
+  "a": 0
+ },
+ {
+  "n": 18,
+  "q": "What is the function of the red blood cells (erythrocytes)?",
+  "o": [
+   "Blood sugar regulation",
+   "Oxygen transport",
+   "Blood coagulation",
+   "Immune defense"
+  ],
+  "a": 1
+ },
+ {
+  "n": 19,
+  "q": "Which of the following is responsible for the blood coagulation?",
+  "o": [
+   "Red blood cells (erythrocytes)",
+   "White blood cells (leucocytes)",
+   "Capillaries of the arteries",
+   "Blood plates (thrombocytes)"
+  ],
+  "a": 3
+ },
+ {
+  "n": 20,
+  "q": "What is the function of the white blood cells (leucocytes)?",
+  "o": [
+   "Immune defense",
+   "Oxygen transport",
+   "Blood coagulation",
+   "Blood sugar regulation"
+  ],
+  "a": 0
+ },
+ {
+  "n": 21,
+  "q": "What is the function of the blood platelets (thrombocytes)?",
+  "o": [
+   "Immune defense",
+   "Oxygen transport",
+   "Blood coagulation",
+   "Blood sugar regulation"
+  ],
+  "a": 2
+ },
+ {
+  "n": 22,
+  "q": "Which of the following is NOT a risk factor for hypoxia?",
+  "o": [
+   "Smoking",
+   "Menstruation",
+   "Diving",
+   "Blood donation"
+  ],
+  "a": 2
+ },
+ {
+  "n": 23,
+  "q": "Anemic hypoxia can be caused by...",
+  "o": [
+   "low pressure.",
+   "alcohol.",
+   "carbon monoxide poisoning.",
+   "high altitudes."
+  ],
+  "a": 2
+ },
+ {
+  "n": 24,
+  "q": "Which type of hypoxia can be caused by high altitude?",
+  "o": [
+   "Hypoxic hypoxia",
+   "Anaemic hypoxia",
+   "Histotoxic hypoxia",
+   "Stagnating hypoxia"
+  ],
+  "a": 0
+ },
+ {
+  "n": 25,
+  "q": "What is an appropriate reaction when a passenger during cruise flight suddenly feels uncomfortable?",
+  "o": [
+   "Avoid conversation and choose a higher airspeed",
+   "Adjust cabin temperature and prevent excessive bank",
+   "Switch on the heater blower and provide thermal blankets",
+   "Give additional oxygen and avoid low load factors"
+  ],
+  "a": 1
+ },
+ {
+  "n": 26,
+  "q": "What ist the correct term for an involuntary and stereotypical reaction of an organism to the stimulation of a receptor?",
+  "o": [
+   "Reduction",
+   "Coherence",
+   "Virulence",
+   "Reflex"
+  ],
+  "a": 3
+ },
+ {
+  "n": 27,
+  "q": "What is the correct term for the system which, among others, controls breathing, digestion, and heart frequency?",
+  "o": [
+   "Autonomic nervous system",
+   "Automatical nervous system",
+   "Critical nervous system",
+   "Compliant nervous system"
+  ],
+  "a": 0
+ },
+ {
+  "n": 28,
+  "q": "From about which altitude on does the night vision capability start to reduce?",
+  "o": [
+   "5000 ft",
+   "3000 ft",
+   "7000 ft",
+   "10000 ft"
+  ],
+  "a": 0
+ },
+ {
+  "n": 29,
+  "q": "What is the parallax error?",
+  "o": [
+   "Wrong interpretation of instruments caused by the angle of vision",
+   "A decoding error in communication between pilots",
+   "Long-sightedness due to aging especially during night",
+   "Misperception of speed during taxiing"
+  ],
+  "a": 0
+ },
+ {
+  "n": 30,
+  "q": "Which characteristic is important when choosing sunglasses used by pilots?",
+  "o": [
+   "No UV filter",
+   "Non-polarised",
+   "Curved sidepiece",
+   "Unbreakable"
+  ],
+  "a": 1
+ },
+ {
+  "n": 31,
+  "q": "What time is required approximately for the eyes to adapt to brightness?",
+  "o": [
+   "10 minutes",
+   "10 seconds",
+   "1 minute",
+   "1 second"
+  ],
+  "a": 1
+ },
+ {
+  "n": 32,
+  "q": "Which part of the visual system is responsible for colour vision?",
+  "o": [
+   "Blind spot",
+   "Rods",
+   "Macula",
+   "Cones"
+  ],
+  "a": 3
+ },
+ {
+  "n": 33,
+  "q": "The connection between middle ear and nose and throat region is called...",
+  "o": [
+   "eustachian tube.",
+   "inner ear.",
+   "cochlea.",
+   "eardrum."
+  ],
+  "a": 0
+ },
+ {
+  "n": 34,
+  "q": "In which situation is it NOT possible to achieve a pressure compensation between the middle ear and the environment?",
+  "o": [
+   "During a light and slow climb",
+   "Breathing takes place using the mouth only",
+   "All windows are completely closed",
+   "The eustachien tube is blocked"
+  ],
+  "a": 3
+ },
+ {
+  "n": 35,
+  "q": "Wings level after a longer period of turning can lead to the impression of...",
+  "o": [
+   "starting a descent.",
+   "starting a climb.",
+   "turning into the opposite direction.",
+   "steady turning in the same direction as before."
+  ],
+  "a": 2
+ },
+ {
+  "n": 36,
+  "q": "Which of the following options does NOT stimulate motion sickness (disorientation)?",
+  "o": [
+   "Non-accelerated straight and level flight",
+   "Flying under the influence of alcohol",
+   "Head movements during turns",
+   "Turbulence in level flight"
+  ],
+  "a": 0
+ },
+ {
+  "n": 37,
+  "q": "An acceleration during a straight horizontal flight can lead to the illusion of...",
+  "o": [
+   "a climb.",
+   "an inverted flight.",
+   "a bank.",
+   "a descent."
+  ],
+  "a": 0
+ },
+ {
+  "n": 38,
+  "q": "A deceleration during a straight horizontal flight can lead to the illusion of...",
+  "o": [
+   "a bank.",
+   "an inverted flight.",
+   "a descent.",
+   "a climb."
+  ],
+  "a": 2
+ },
+ {
+  "n": 39,
+  "q": "What is a Coriolis illusion?",
+  "o": [
+   "Heavy vertigo due to head movements during turns",
+   "Wrong interpretation of altitude during approach",
+   "Apparent movement of static objects at night",
+   "False perception of colour due to strong accelerations"
+  ],
+  "a": 0
+ },
+ {
+  "n": 40,
+  "q": "Which optical illusion might be caused by a runway with an upslope during the approach?",
+  "o": [
+   "The pilot has the feeling that the approach is too fast and reduces the speed below the normal approach speed",
+   "The pilot has the feeling that the approach is too slow and speeds up above the normal approach speed",
+   "The pilot has the feeling that the approach is too high and therefore descents below the regular glide slope",
+   "The pilot has the feeling that the approach is too low and therefore approaches the runway above the regular glide slope"
+  ],
+  "a": 2
+ },
+ {
+  "n": 41,
+  "q": "What impression may be caused when approaching a runway with an upslope?",
+  "o": [
+   "An undershoot",
+   "A hard landing",
+   "An overshoot",
+   "A landing beside the centerline"
+  ],
+  "a": 2
+ },
+ {
+  "n": 42,
+  "q": "The occurence of a vertigo is most likely when moving the head...",
+  "o": [
+   "during a climb.",
+   "during a straight horizontal flight.",
+   "during a turn.",
+   "during a descent."
+  ],
+  "a": 2
+ },
+ {
+  "n": 43,
+  "q": "A Grey-out is the result of...",
+  "o": [
+   "hypoxia.",
+   "hyperventilation.",
+   "positive g-forces.",
+   "tiredness."
+  ],
+  "a": 2
+ },
+ {
+  "n": 44,
+  "q": "Visual illusions are mostly caused by...",
+  "o": [
+   "colour blindness.",
+   "misinterpretation of the brain.",
+   "binocular vision.",
+   "rapid eye movements."
+  ],
+  "a": 1
+ },
+ {
+  "n": 45,
+  "q": "The human circadian cycle is based on a cycle of approximately...",
+  "o": [
+   "22 hours.",
+   "25 hours.",
+   "10 hours.",
+   "13 hours."
+  ],
+  "a": 1
+ },
+ {
+  "n": 46,
+  "q": "The average decrease of blood alcohol level for an adult in one hour is approximately...",
+  "o": [
+   "0.01 percent.",
+   "0.03 percent.",
+   "0.1 percent.",
+   "0.3 percent."
+  ],
+  "a": 0
+ },
+ {
+  "n": 47,
+  "q": "What has to be taken into consideration when comparing medication which is only available on prescription with medication that is available over the counter?",
+  "o": [
+   "There is a notification requirement for medication which is sold over the counter if it is taken for a period exceeding 10 days",
+   "Medication which is available over the counter is safe as long as a doctor has not expressed an opinion to the contrary",
+   "Medication which is only available on prescription is considered to have an impact on flight performance only if explicitly noted on the package insert",
+   "Generally both types of medication have to be handled in the same way"
+  ],
+  "a": 3
+ },
+ {
+  "n": 48,
+  "q": "Which answer states a risk factor for diabetes?",
+  "o": [
+   "Alcohol consumption",
+   "Overweight",
+   "Smoking",
+   "Sleep deficiency"
+  ],
+  "a": 1
+ },
+ {
+  "n": 49,
+  "q": "A risk factor for decompression sickness is...",
+  "o": [
+   "sports.",
+   "smoking.",
+   "scuba diving prior to flight.",
+   "100 % oxygen after decompression."
+  ],
+  "a": 2
+ },
+ {
+  "n": 50,
+  "q": "Which of the following options does NOT require an immendiate consultation of an aeromedical examiner?",
+  "o": [
+   "Preventive dental screening",
+   "Regular intake of medication",
+   "First prescription of glasses",
+   "Pregnancy"
+  ],
+  "a": 0
+ },
+ {
+  "n": 51,
+  "q": "Which statement is correct with regard to the interaction between perception and experience?",
+  "o": [
+   "Experience and perception are totally different parts of the perception process",
+   "The interaction between perception and experience is limited to optical illusions",
+   "Experience has a significant influence to our perception",
+   "The interaction has no relevance for flight safety"
+  ],
+  "a": 2
+ },
+ {
+  "n": 52,
+  "q": "Which statement is correct with regard to the short-term memory?",
+  "o": [
+   "It can store 3 (±1) items for 5 to 10 seconds",
+   "It can store 5 (±2) items for 1 to 2 minutes",
+   "It can store 10 (±5) items for 30 to 60 seconds",
+   "It can store 7 (±2) items for 10 to 20 seconds"
+  ],
+  "a": 3
+ },
+ {
+  "n": 53,
+  "q": "For what approximate time period can the short-time memory store information?",
+  "o": [
+   "30 to 40 seconds",
+   "35 to 50 seconds",
+   "3 to 7 seconds",
+   "10 to 20 seconds"
+  ],
+  "a": 3
+ },
+ {
+  "n": 54,
+  "q": "What is a latent error?",
+  "o": [
+   "An error which has an immediate effect on the controls",
+   "An error which is made by the pilot actively and consciously",
+   "An error which only has consequences after landing",
+   "An error which remains undetected in the system for a long time"
+  ],
+  "a": 3
+ },
+ {
+  "n": 55,
+  "q": "What does the term \"confirmation bias\" mean?",
+  "o": [
+   "The bias to confirm each radio call",
+   "The feedback loop in a closed communication",
+   "The preference to find arguments to proof the own mental model",
+   "The critical check of ambiguous situations in flight"
+  ],
+  "a": 2
+ },
+ {
+  "n": 56,
+  "q": "What does the abbreviation \"CFIT\" mean?",
+  "o": [
+   "Cargo Fire in Tail Compartment",
+   "Company Fuel Index Tool",
+   "Central Flight Instructor Training",
+   "Controlled Flight Into Terrain"
+  ],
+  "a": 3
+ },
+ {
+  "n": 57,
+  "q": "The ongoing process to monitor the current flight situation is called...",
+  "o": [
+   "situational awareness.",
+   "anticipatory check procedure.",
+   "constant flight check.",
+   "situational thinking."
+  ],
+  "a": 0
+ },
+ {
+  "n": 58,
+  "q": "Regarding the communication model, how can the use of the same code during radio communication be ensured?",
+  "o": [
+   "By a particular frequency allocation",
+   "By the use of proper headsets",
+   "By the use of radio phraseology",
+   "By using radios certified for aviation use only"
+  ],
+  "a": 2
+ },
+ {
+  "n": 59,
+  "q": "Which of the following attitudes are not hazardous when piloting an aircraft?",
+  "o": [
+   "Synergetic",
+   "Infallibility",
+   "Macho",
+   "Impulsivity"
+  ],
+  "a": 0
+ },
+ {
+  "n": 60,
+  "q": "In what different ways can a risk be handled appropriately?",
+  "o": [
+   "Avoid, reduce, transfer, accept",
+   "Extrude, avoid, palliate, transfer",
+   "Ignore, accept, transfer, extrude",
+   "Avoid, ignore, palliate, reduce"
+  ],
+  "a": 0
+ },
+ {
+  "n": 61,
+  "q": "Under which circumstances is it more likely to accept higher risks?",
+  "o": [
+   "Due to group-dynamic effects",
+   "During check flights due to a high level of nervousness",
+   "During flight planning when excellent weather is forecast",
+   "If there is not enough information available"
+  ],
+  "a": 0
+ },
+ {
+  "n": 62,
+  "q": "What is the meaning of \"risky shift\"?",
+  "o": [
+   "Crossing of rudder and ailerons on short final",
+   "The tendency to accept higher risks in groups",
+   "Spontaneous change of landing direction when the runway has an upslope",
+   "Seat adjustment in flight"
+  ],
+  "a": 1
+ },
+ {
+  "n": 63,
+  "q": "Which dangerous attitudes are often combined?",
+  "o": [
+   "Self-abandonment and macho",
+   "Invulnerability and self-abandonment",
+   "Impulsivity and carefulness",
+   "Macho and invulnerability"
+  ],
+  "a": 3
+ },
+ {
+  "n": 64,
+  "q": "What is an indication for a macho attitude?",
+  "o": [
+   "Comprehensive risk assessment when faced with unfamiliar situations",
+   "Quick resignation in complex and critical situations",
+   "Careful walkaround procedure",
+   "Risky flight maneuvers to impress spectators on ground"
+  ],
+  "a": 3
+ },
+ {
+  "n": 65,
+  "q": "Which factor can lead to human error?",
+  "o": [
+   "Double check of relevant actions",
+   "Proper use of checklists",
+   "The bias to see what we expect to see",
+   "To be doubtful if something looks unclear or ambiguous"
+  ],
+  "a": 2
+ },
+ {
+  "n": 66,
+  "q": "What is the best combination of traits with respect to the individual attitude and behaviour for a pilot?",
+  "o": [
+   "Introverted - unstable",
+   "Introverted - stable",
+   "Extroverted - unstable",
+   "Extroverted - stable"
+  ],
+  "a": 3
+ },
+ {
+  "n": 67,
+  "q": "Complacency is a risk due to...",
+  "o": [
+   "the high error rate of technical systems.",
+   "the high number of mistakes normally made by humans.",
+   "better training options for young pilots.",
+   "increased cockpit automation."
+  ],
+  "a": 3
+ },
+ {
+  "n": 68,
+  "q": "Which of the following qualities are influenced by stress?\n1. Attention\n2. Concentration\n3. Responsiveness\n4. Memory",
+  "o": [
+   "2, 4",
+   "1, 2, 3, 4",
+   "1",
+   "1, 2, 3"
+  ],
+  "a": 1
+ },
+ {
+  "n": 69,
+  "q": "Which answer is correct concerning stress?",
+  "o": [
+   "Stress can occur if there seems to be no solution for a given problem",
+   "Stress and its different symptoms are irrelevant for flight safety",
+   "Training and experience have no influence on the occurence of stress",
+   "Everybody reacts to stress in the same manner"
+  ],
+  "a": 0
+ },
+ {
+  "n": 70,
+  "q": "What can cause an increased number of errors, tunnel vision and reduced attention?",
+  "o": [
+   "Fatigue",
+   "Unhealthy food",
+   "Sports",
+   "Relaxation training"
+  ],
+  "a": 0
+ }
+]
